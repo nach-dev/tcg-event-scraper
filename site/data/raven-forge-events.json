@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T15:51:49.985346-05:00",
+  "generated_at": "2026-12-14T16:15:01.865325-05:00",
   "timezone": "America/New_York",
   "store": {
     "name": "Raven Forge Games",
@@ -32,7 +32,7 @@
         "Gundam Card Game"
       ],
       "url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
-      "status": "scanned",
+      "status": "error",
       "candidate_count": 0
     },
     {
