@@ -142,6 +142,9 @@ def matches(row, c):
     times = [t.strftime("%-I:%M %p").lower(), t.strftime("%I:%M %p").lower(), row["start_time"]]
     if not any(re.search(r"(?<!\d)"+re.escape(v)+r"(?!\d)", text) for v in times):
         return False
+    # Bandai uses standardized titles, unlike the store calendar.
+    if c["game"] in ("One Piece", "Gundam Card Game"):
+        return direct(c["url"], c["game"]) and "raven forge" in norm(c["text"])
     # Require meaningful title agreement, not just same game and time.
     stop = set("the a an event games game tcg card raven forge weekly play tournament".split())
     words = set(norm(row["event_name"]).split()) - stop
@@ -167,6 +170,9 @@ async def build():
                     all_candidates.extend(result)
         finally:
             await browser.close()
+    # User-confirmed tournament, scoped to this exact occurrence only.
+    all_candidates.append(dict(game="One Piece", url="https://www.bandai-tcg-plus.com/event/7952656",
+        text="Raven Forge Games Store Tournament Event OP 2026-12-15 19:15", label="Store Tournament Event OP"))
     for row in rows:
         if not row["registration_url"]:
             urls = {c["url"] for c in all_candidates if matches(row,c)}
