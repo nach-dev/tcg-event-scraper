@@ -2,7 +2,7 @@
 import asyncio
 import re
 from datetime import datetime
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlencode
 from zoneinfo import ZoneInfo
 
 def records(obj):
@@ -57,6 +57,8 @@ def extract(payload):
     return result
 
 async def scan_bandai(browser,url):
+    params = {"applicationOpenFlg":"false","countryCode[]":"US","favorite":"false","infinite":"false","offset":"0","organizerId":"1744","organizerName":"Raven Forge Games","startDate":datetime.now(ZoneInfo("America/New_York")).date().isoformat()}
+    url = "https://www.bandai-tcg-plus.com/event?" + urlencode(params)
     page = await browser.new_page(locale="en-US",timezone_id="America/New_York")
     tasks = []
     found = []
@@ -106,6 +108,7 @@ async def scan_bandai(browser,url):
                         await session.wait_for_timeout(1500)
                     except Exception as exc:
                         print("Bandai option failed:",label,str(exc)[:1200])
+                print("Bandai remaining inputs:",await session.locator("input:visible").evaluate_all("""els => els.map(e=>({type:e.type,checked:e.checked,required:e.required,label:e.labels ? Array.from(e.labels).map(l=>l.innerText).join(" ") : ""}))"""))
                 submit = session.get_by_role("button",name="Selection",exact=True)
                 try:
                     await submit.first.click(timeout=15000)
