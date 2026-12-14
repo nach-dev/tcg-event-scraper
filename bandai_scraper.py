@@ -70,6 +70,8 @@ async def scan_bandai(browser,url):
             if "json" not in response.headers.get("content-type","").lower():
                 return
             data = await response.json()
+            if p.path == "/api/user/event/list" and response.status == 400:
+                print("Bandai search validation:",str(data.get("validations",{}))[:2000] if isinstance(data,dict) else "unexpected response")
             rows = extract(data)
             found.extend(rows)
             keys = sorted({k for r in list(records(data))[:30] for k in r.keys()})[:80]
@@ -122,6 +124,18 @@ async def scan_bandai(browser,url):
                     await session.wait_for_timeout(6000)
                     print("Bandai selection submitted:",title,"path:",urlparse(session.url).path)
                     await session.goto(url,wait_until="domcontentloaded",timeout=45000)
+                    await session.wait_for_timeout(4000)
+                    for label in ("United States of America", "North Carolina"):
+                        for sel in await session.locator("select:visible").all():
+                            if label in [o.strip() for o in await sel.locator("option").all_text_contents()] and await sel.is_enabled():
+                                await sel.select_option(label=label,timeout=10000)
+                                print("Bandai search filter:",label)
+                                await session.wait_for_timeout(1000)
+                                break
+                    search = session.get_by_role("button",name="Search",exact=True)
+                    if await search.count() == 1:
+                        await search.click(timeout=10000)
+                        print("Bandai search submitted")
                     await session.wait_for_timeout(12000)
                 except Exception as exc:
                     print("Bandai submit failed:",title,str(exc)[:1500])
