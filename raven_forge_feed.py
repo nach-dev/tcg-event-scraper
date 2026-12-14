@@ -125,6 +125,9 @@ async def candidates(browser, url, games):
                     g=games[0]
                 if g in games and direct(link["url"], g):
                     found.append(dict(game=g, url=link["url"], text=txt, label=link["label"]))
+        if "Riftbound" in games:
+            for c in found:
+                print("Riftbound candidate:",c["url"],repr(c["text"][:900]))
         return found
     finally:
         await page.close()
@@ -144,6 +147,8 @@ def matches(row, c):
         return False
     # Bandai uses standardized titles, unlike the store calendar.
     if c["game"] in ("One Piece", "Gundam Card Game"):
+        return direct(c["url"], c["game"]) and "raven forge" in norm(c["text"])
+    if c["game"] == "Riftbound":
         return direct(c["url"], c["game"]) and "raven forge" in norm(c["text"])
     # Require meaningful title agreement, not just same game and time.
     stop = set("the a an event games game tcg card raven forge weekly play tournament".split())
@@ -170,10 +175,8 @@ async def build():
                     all_candidates.extend(result)
         finally:
             await browser.close()
-    # User-confirmed tournament, scoped to this exact occurrence only.
-    all_candidates.append(dict(game="One Piece", url="https://www.bandai-tcg-plus.com/event/7952656",
-        text="Raven Forge Games Store Tournament Event OP 2026-12-15 19:15", label="Store Tournament Event OP"))
     for row in rows:
+        row["registration_options"] = []
         if not row["registration_url"]:
             urls = {c["url"] for c in all_candidates if matches(row,c)}
             if len(urls)==1:
@@ -181,8 +184,15 @@ async def build():
                 row["match_status"] = "matched_event"
             elif len(urls)>1:
                 row["match_status"] = "ambiguous"
+                if row["game_type"] in ("One Piece","Gundam Card Game") and "+" in row["event_name"]:
+                    row["registration_options"] = sorted(
+                        {c["url"]:dict(url=c["url"],label=c["label"],application_open=c.get("application_open")) for c in all_candidates if c["url"] in urls}.values(),key=lambda x:x["label"])
+                    row["match_status"] = "multiple_events"
+        if row["registration_url"]:
+            c = next((c for c in all_candidates if c["url"] == row["registration_url"]),{})
+            row["registration_options"] = [dict(url=row["registration_url"],label=c.get("label","View Event Details"),application_open=c.get("application_open"))]
         row["button_url"] = row["registration_url"] or row["fallback_url"]
-        row["button_label"] = "View Event Details" if row["registration_url"] else "Find Event" if row["fallback_url"] else None
+        row["button_label"] = "Register to Play" if len(row["registration_options"]) == 1 and row["registration_options"][0]["application_open"] is True else "View Event Details" if row["registration_url"] else "Find Event" if row["fallback_url"] else None
     rows.sort(key=lambda r:(r["event_date"],r["start_time"] or "",r["event_name"]))
     feed = dict(schema_version=2, generated_at=datetime.now(TZ).isoformat(), timezone=str(TZ),
         store=dict(name="Raven Forge Games",address="132 S. Steele St., Sanford, NC 27330",city="Sanford",state="NC"),
