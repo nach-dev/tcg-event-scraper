@@ -78,6 +78,29 @@ async def scan_bandai(browser,url):
     try:
         await page.goto(url,wait_until="domcontentloaded",timeout=45000)
         await page.wait_for_timeout(15000)
+        # The initial page is a language/country/game selection gate.
+        for title in ("ONE PIECE CARD GAME (English)", "GUNDAM CARD GAME (English)"):
+            await page.goto(url,wait_until="domcontentloaded",timeout=45000)
+            await page.wait_for_timeout(4000)
+            try:
+                reject = page.get_by_role("button",name="I am under 16, or reject all cookies",exact=True)
+                if await reject.count() and await reject.first.is_visible():
+                    await reject.first.click(timeout=3000)
+                selects = page.locator("select")
+                for label in ("English","United States of America",title):
+                    for i in range(await selects.count()):
+                        sel = selects.nth(i)
+                        options = await sel.locator("option").all_text_contents()
+                        if label in [o.strip() for o in options] and await sel.is_visible():
+                            await sel.select_option(label=label)
+                            break
+                submit = page.get_by_role("button",name="Selection",exact=True)
+                if await submit.count() and await submit.first.is_visible():
+                    await submit.first.click(timeout=5000)
+                await page.wait_for_timeout(10000)
+                print("Bandai selected game:",title,"page path:",urlparse(page.url).path)
+            except Exception as exc:
+                print("Bandai selection error:",title,type(exc).__name__)
         print("Bandai page title:",await page.title())
         print("Bandai controls:",await page.locator("button, select").all_inner_texts())
         if tasks:
