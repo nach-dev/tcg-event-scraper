@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T17:11:14.023548-05:00",
+  "generated_at": "2026-12-14T17:27:06.765605-05:00",
   "timezone": "America/New_York",
   "store": {
     "name": "Raven Forge Games",
@@ -33,7 +33,7 @@
       ],
       "url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "status": "scanned",
-      "candidate_count": 10
+      "candidate_count": 0
     },
     {
       "games": [
@@ -138,18 +138,12 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": "https://www.bandai-tcg-plus.com/event/7952325",
-      "match_status": "matched_event",
+      "registration_url": null,
+      "match_status": "unmatched",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
-      "registration_options": [
-        {
-          "url": "https://www.bandai-tcg-plus.com/event/7952325",
-          "label": "[Oct - Dec 2026] Store Tournament Event GD",
-          "application_open": null
-        }
-      ],
-      "button_url": "https://www.bandai-tcg-plus.com/event/7952325",
-      "button_label": "View Event Details"
+      "registration_options": [],
+      "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "66ik8iippcrv5qphn41t1fgd9q@google.com:2026-12-15",
@@ -243,20 +237,9 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": null,
-      "match_status": "multiple_events",
+      "match_status": "unmatched",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
-      "registration_options": [
-        {
-          "url": "https://www.bandai-tcg-plus.com/event/8521495",
-          "label": "Pirates Party 2026 Vol.4",
-          "application_open": null
-        },
-        {
-          "url": "https://www.bandai-tcg-plus.com/event/7952656",
-          "label": "[Oct-Dec 2026]Store Tournament Event OP",
-          "application_open": null
-        }
-      ],
+      "registration_options": [],
       "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "button_label": "Find Event"
     },
@@ -322,12 +305,18 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://playriftbound.com/en-US/events/117243272911581503",
+      "match_status": "matched_event",
       "fallback_url": "https://playriftbound.com/en-US/events?lat=35.469829499999996&lng=-79.2099497&distance=8047",
-      "registration_options": [],
-      "button_url": "https://playriftbound.com/en-US/events?lat=35.469829499999996&lng=-79.2099497&distance=8047",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://playriftbound.com/en-US/events/117243272911581503",
+          "label": "DEC\n16\nWEDNESDAY • 6:30 PM\nRIFTBOUND NEXUS NIGHTS\nNexus Nights • 1v1 • Constructed\n$5\n0/32\n\nRaven Forge Games • 2 mi. • Sanford, NC",
+          "application_open": null
+        }
+      ],
+      "button_url": "https://playriftbound.com/en-US/events/117243272911581503",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "2h75agp6vsiiki7m49sf8pa86b@google.com:2026-12-16T19:00:00-05:00",
@@ -673,12 +662,18 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://playriftbound.com/en-US/events/117134622615945248",
+      "match_status": "matched_event",
       "fallback_url": "https://playriftbound.com/en-US/events?lat=35.469829499999996&lng=-79.2099497&distance=8047",
-      "registration_options": [],
-      "button_url": "https://playriftbound.com/en-US/events?lat=35.469829499999996&lng=-79.2099497&distance=8047",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://playriftbound.com/en-US/events/117134622615945248",
+          "label": "DEC\n19\nSATURDAY • 3:00 PM\nRIFTBOUND RADIANCE SUMMONER SKIRMISH\nSummoner Skirmish • 1v1 • Constructed\n$15\n2/48\n\nRaven Forge Games • 2 mi. • Sanford, NC",
+          "application_open": null
+        }
+      ],
+      "button_url": "https://playriftbound.com/en-US/events/117134622615945248",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "557b4tlumvrs3a6t6rrihcrdka@google.com:2026-12-19T18:00:00-05:00",
@@ -719,18 +714,12 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": "https://www.bandai-tcg-plus.com/event/7410855",
-      "match_status": "matched_event",
+      "registration_url": null,
+      "match_status": "unmatched",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
-      "registration_options": [
-        {
-          "url": "https://www.bandai-tcg-plus.com/event/7410855",
-          "label": "[North America] ST-37 & ST-38 Release Event ",
-          "application_open": null
-        }
-      ],
-      "button_url": "https://www.bandai-tcg-plus.com/event/7410855",
-      "button_label": "View Event Details"
+      "registration_options": [],
+      "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "66ik8iippcrv5qphn41t1fgd9q@google.com:2026-12-20",
@@ -955,18 +944,12 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": "https://www.bandai-tcg-plus.com/event/7952326",
-      "match_status": "matched_event",
+      "registration_url": null,
+      "match_status": "unmatched",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
-      "registration_options": [
-        {
-          "url": "https://www.bandai-tcg-plus.com/event/7952326",
-          "label": "[Oct - Dec 2026] Store Tournament Event GD",
-          "application_open": null
-        }
-      ],
-      "button_url": "https://www.bandai-tcg-plus.com/event/7952326",
-      "button_label": "View Event Details"
+      "registration_options": [],
+      "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "66ik8iippcrv5qphn41t1fgd9q@google.com:2026-12-22",
@@ -1059,18 +1042,12 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": "https://www.bandai-tcg-plus.com/event/7952657",
-      "match_status": "matched_event",
+      "registration_url": null,
+      "match_status": "unmatched",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
-      "registration_options": [
-        {
-          "url": "https://www.bandai-tcg-plus.com/event/7952657",
-          "label": "[Oct-Dec 2026]Store Tournament Event OP",
-          "application_open": null
-        }
-      ],
-      "button_url": "https://www.bandai-tcg-plus.com/event/7952657",
-      "button_label": "View Event Details"
+      "registration_options": [],
+      "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "66ik8iippcrv5qphn41t1fgd9q@google.com:2026-12-23",
@@ -1134,12 +1111,18 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://playriftbound.com/en-US/events/117243273684026317",
+      "match_status": "matched_event",
       "fallback_url": "https://playriftbound.com/en-US/events?lat=35.469829499999996&lng=-79.2099497&distance=8047",
-      "registration_options": [],
-      "button_url": "https://playriftbound.com/en-US/events?lat=35.469829499999996&lng=-79.2099497&distance=8047",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://playriftbound.com/en-US/events/117243273684026317",
+          "label": "DEC\n23\nWEDNESDAY • 6:30 PM\nRIFTBOUND NEXUS NIGHTS\nNexus Nights • 1v1 • Constructed\n$5\n0/32\n\nRaven Forge Games • 2 mi. • Sanford, NC",
+          "application_open": null
+        }
+      ],
+      "button_url": "https://playriftbound.com/en-US/events/117243273684026317",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "2h75agp6vsiiki7m49sf8pa86b@google.com:2026-12-23T19:00:00-05:00",
@@ -1324,18 +1307,12 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": "https://www.bandai-tcg-plus.com/event/7952332",
-      "match_status": "matched_event",
+      "registration_url": null,
+      "match_status": "unmatched",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
-      "registration_options": [
-        {
-          "url": "https://www.bandai-tcg-plus.com/event/7952332",
-          "label": "[Oct - Dec 2026] Store Tournament Event GD",
-          "application_open": null
-        }
-      ],
-      "button_url": "https://www.bandai-tcg-plus.com/event/7952332",
-      "button_label": "View Event Details"
+      "registration_options": [],
+      "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "66ik8iippcrv5qphn41t1fgd9q@google.com:2026-12-27",
@@ -1514,18 +1491,12 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": "https://www.bandai-tcg-plus.com/event/7952327",
-      "match_status": "matched_event",
+      "registration_url": null,
+      "match_status": "unmatched",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
-      "registration_options": [
-        {
-          "url": "https://www.bandai-tcg-plus.com/event/7952327",
-          "label": "[Oct - Dec 2026] Store Tournament Event GD",
-          "application_open": null
-        }
-      ],
-      "button_url": "https://www.bandai-tcg-plus.com/event/7952327",
-      "button_label": "View Event Details"
+      "registration_options": [],
+      "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "66ik8iippcrv5qphn41t1fgd9q@google.com:2026-12-29",
@@ -1618,18 +1589,12 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": "https://www.bandai-tcg-plus.com/event/7952658",
-      "match_status": "matched_event",
+      "registration_url": null,
+      "match_status": "unmatched",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
-      "registration_options": [
-        {
-          "url": "https://www.bandai-tcg-plus.com/event/7952658",
-          "label": "[Oct-Dec 2026]Store Tournament Event OP",
-          "application_open": null
-        }
-      ],
-      "button_url": "https://www.bandai-tcg-plus.com/event/7952658",
-      "button_label": "View Event Details"
+      "registration_options": [],
+      "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "66ik8iippcrv5qphn41t1fgd9q@google.com:2026-12-30",
@@ -4150,12 +4115,18 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://playriftbound.com/en-US/events/117571720906256150",
+      "match_status": "matched_event",
       "fallback_url": "https://playriftbound.com/en-US/events?lat=35.469829499999996&lng=-79.2099497&distance=8047",
-      "registration_options": [],
-      "button_url": "https://playriftbound.com/en-US/events?lat=35.469829499999996&lng=-79.2099497&distance=8047",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://playriftbound.com/en-US/events/117571720906256150",
+          "label": "JAN\n23\nSATURDAY • 3:00 PM\nRIFTBOUND LEGACY PRE-RIFT\nPre-Rift • 1v1 • Limited - Sealed\n$30\n1/32\n\nRaven Forge Games • 2 mi. • Sanford, NC",
+          "application_open": null
+        }
+      ],
+      "button_url": "https://playriftbound.com/en-US/events/117571720906256150",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "2k7m7gorheck9466n85ebm4jtu@google.com:2027-01-23T19:00:00-05:00",
@@ -4173,18 +4144,12 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": "https://www.bandai-tcg-plus.com/event/8863867",
-      "match_status": "matched_event",
+      "registration_url": null,
+      "match_status": "unmatched",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
-      "registration_options": [
-        {
-          "url": "https://www.bandai-tcg-plus.com/event/8863867",
-          "label": "GUNDAM CARD GAME \"CLAIM MIORINE\" 3on3 Battle (Wave 2)",
-          "application_open": null
-        }
-      ],
-      "button_url": "https://www.bandai-tcg-plus.com/event/8863867",
-      "button_label": "View Event Details"
+      "registration_options": [],
+      "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "66ik8iippcrv5qphn41t1fgd9q@google.com:2027-01-24",
