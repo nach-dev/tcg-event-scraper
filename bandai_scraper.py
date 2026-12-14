@@ -78,29 +78,49 @@ async def scan_bandai(browser,url):
     try:
         await page.goto(url,wait_until="domcontentloaded",timeout=45000)
         await page.wait_for_timeout(15000)
-        # The initial page is a language/country/game selection gate.
+        # Isolate each game in its own browser session.
         for title in ("ONE PIECE CARD GAME (English)", "GUNDAM CARD GAME (English)"):
-            await page.goto(url,wait_until="domcontentloaded",timeout=45000)
-            await page.wait_for_timeout(4000)
+            session = await browser.new_page(locale="en-US",timezone_id="America/New_York")
+            session.on("response",lambda response:tasks.append(asyncio.create_task(inspect(response))))
             try:
-                reject = page.get_by_role("button",name="I am under 16, or reject all cookies",exact=True)
+                await session.goto(url,wait_until="domcontentloaded",timeout=45000)
+                await session.locator("select").first.wait_for(timeout=20000)
+                reject = session.get_by_role("button",name="I am under 16, or reject all cookies",exact=True)
                 if await reject.count() and await reject.first.is_visible():
-                    await reject.first.click(timeout=3000)
-                selects = page.locator("select")
+                    try:
+                        await reject.first.click(timeout=5000)
+                    except Exception as exc:
+                        print("Bandai cookie control:",str(exc)[:700])
                 for label in ("English","United States of America",title):
-                    for i in range(await selects.count()):
-                        sel = selects.nth(i)
-                        options = await sel.locator("option").all_text_contents()
-                        if label in [o.strip() for o in options] and await sel.is_visible():
-                            await sel.select_option(label=label)
-                            break
-                submit = page.get_by_role("button",name="Selection",exact=True)
-                if await submit.count() and await submit.first.is_visible():
-                    await submit.first.click(timeout=5000)
-                await page.wait_for_timeout(10000)
-                print("Bandai selected game:",title,"page path:",urlparse(page.url).path)
-            except Exception as exc:
-                print("Bandai selection error:",title,type(exc).__name__)
+                    try:
+                        # Wait for an enabled option; country changes can rebuild game options.
+                        await session.wait_for_function("""label => Array.from(document.querySelectorAll('select')).some(s => !s.disabled && Array.from(s.options).some(o => o.text.trim()===label && !o.disabled))""",arg=label,timeout=15000)
+                        selects = session.locator("select")
+                        for i in range(await selects.count()):
+                            sel = selects.nth(i)
+                            options = await sel.locator("option").all_text_contents()
+                            if label in [o.strip() for o in options] and await sel.is_enabled():
+                                await sel.select_option(label=label,timeout=10000)
+                                print("Bandai selected:",label,"value:",await sel.input_value())
+                                break
+                        await session.wait_for_timeout(1500)
+                    except Exception as exc:
+                        print("Bandai option failed:",label,str(exc)[:1200])
+                submit = session.get_by_role("button",name="Selection",exact=True)
+                try:
+                    await submit.first.click(timeout=15000)
+                    await session.wait_for_timeout(6000)
+                    print("Bandai selection submitted:",title,"path:",urlparse(session.url).path)
+                    await session.goto(url,wait_until="domcontentloaded",timeout=45000)
+                    await session.wait_for_timeout(12000)
+                except Exception as exc:
+                    print("Bandai submit failed:",title,str(exc)[:1500])
+                print("Bandai visible controls after selection:",await session.locator("button:visible, select:visible").all_inner_texts())
+                print("Bandai page excerpt:",(await session.locator("body").inner_text())[:2500])
+                if tasks:
+                    await asyncio.gather(*tasks,return_exceptions=True)
+            finally:
+                await session.close()
         print("Bandai page title:",await page.title())
         print("Bandai controls:",await page.locator("button, select").all_inner_texts())
         if tasks:
