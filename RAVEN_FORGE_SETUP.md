@@ -1,17 +1,9 @@
-# Raven Forge store-only feed
+# Raven Forge Wix integration
 
-The scraper now writes `site/data/raven-forge-events.json` in addition to the
-existing national event files. The website should consume only this new file.
+Feed: https://nach-dev.github.io/tcg-event-scraper/site/data/raven-forge-events.json
 
-Connected official store pages:
+Schema version 2. Google Calendar is the schedule of record. Upcoming 60 days, America/New_York. Star Wars excluded. Refresh every six hours via Update Events workflow.
 
-- Disney Lorcana: Raven Forge Games store ID `d9a4caf9-daf1-43d2-8c26-83879cccd8a9`
-- Magic: The Gathering: Wizards store ID `14156`
-- Pokémon: Play! Pokémon location GUID `f6cba702-09c8-c1d4-cf12-ad908a8096fd`
+Use events[] and filter event_date to the desired local week. Use calendar_event_id as the unique key. Display event_name, event_date_display, event_time_display (or All day), and event_description as plain text. Use button_url and button_label together; hide button when null. Open external links in a new tab. Never label a store locator as direct registration. registration_url is an individual event detail URL, not necessarily a registration form. match_status is calendar_link, matched_event, ambiguous or unmatched. Preserve existing Wix design. Check generated_at for freshness and schema_version before using the feed.
 
-One Piece and Gundam are intentionally marked `needs_store_url` until
-an official public Raven Forge store page is available. National events are not
-allowed into the store-only feed.
-
-The existing GitHub Actions workflow already runs `build_events.py` and commits
-all files under `site/data`, so no workflow change is required.
+Source scans are best effort and may return zero candidates when a provider requires login or uses non-link controls. Inspect sources[] diagnostics and Actions logs. A calendar failure preserves the prior feed. Do not invent event URLs. Manual workflow dispatch is available in GitHub Actions. Live provider matching still requires verification after the first successful run.
