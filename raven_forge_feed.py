@@ -10,6 +10,7 @@ import orjson
 from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright
 from scrapers import fetch_html, RAVEN_FORGE_CALENDAR_ICS_URL, raven_forge_pokemon_url
+from bandai_scraper import scan_bandai
 from icalendar import Calendar
 from recurring_ical_events import of
 
@@ -96,6 +97,8 @@ async def calendar_rows():
     return list({r["calendar_event_id"]:r for r in rows}.values())
 
 async def candidates(browser, url, games):
+    if url == BANDAI:
+        return await scan_bandai(browser, url)
     page = await browser.new_page()
     try:
         await page.goto(url, wait_until="domcontentloaded", timeout=45000)
