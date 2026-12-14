@@ -109,6 +109,13 @@ async def scan_bandai(browser,url):
                     except Exception as exc:
                         print("Bandai option failed:",label,str(exc)[:1200])
                 print("Bandai remaining inputs:",await session.locator("input:visible").evaluate_all("""els => els.map(e=>({type:e.type,checked:e.checked,required:e.required,label:e.labels ? Array.from(e.labels).map(l=>l.innerText).join(" ") : ""}))"""))
+                # Operator explicitly authorized the setup acknowledgment.
+                consent = session.get_by_role("checkbox",name=re.compile(r"I accept Privacy Policy and Terms of Service",re.I))
+                if await consent.count() == 1:
+                    await consent.check(timeout=10000)
+                    print("Bandai setup acknowledgment checked:",await consent.is_checked())
+                else:
+                    print("Bandai acknowledgment control not uniquely identified")
                 submit = session.get_by_role("button",name="Selection",exact=True)
                 try:
                     await submit.first.click(timeout=15000)
