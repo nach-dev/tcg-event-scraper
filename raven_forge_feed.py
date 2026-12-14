@@ -99,7 +99,7 @@ async def calendar_rows():
 async def candidates(browser, url, games):
     if url == BANDAI:
         return await scan_bandai(browser, url)
-    page = await browser.new_page()
+    page = await browser.new_page(locale="en-US", timezone_id="America/New_York")
     try:
         await page.goto(url, wait_until="domcontentloaded", timeout=45000)
         await page.wait_for_timeout(9000)
@@ -137,7 +137,7 @@ def matches(row, c):
         return False
     dt = datetime.fromisoformat(row["event_date"])
     t = datetime.strptime(row["start_time"], "%H:%M")
-    text = c["text"].lower()
+    text = " ".join(c["text"].lower().split())
     dates = [dt.strftime("%Y-%m-%d"), dt.strftime("%m/%d/%Y"), dt.strftime("%-m/%-d/%Y"),
              dt.strftime("%b %-d"), dt.strftime("%B %-d")]
     if not any(re.search(r"(?<!\w)"+re.escape(d.lower())+r"(?!\d)", text) for d in dates):
@@ -149,7 +149,8 @@ def matches(row, c):
     if c["game"] in ("One Piece", "Gundam Card Game"):
         return direct(c["url"], c["game"]) and "raven forge" in norm(c["text"])
     if c["game"] == "Riftbound":
-        return direct(c["url"], c["game"]) and "raven forge" in norm(c["text"])
+        words = set(norm(row["event_name"]).split()) - {"riftbound","night","nights","weekly","event"}
+        return direct(c["url"], c["game"]) and "raven forge" in norm(c["text"]) and bool(words) and words.issubset(set(norm(c["text"]).split()))
     # Require meaningful title agreement, not just same game and time.
     stop = set("the a an event games game tcg card raven forge weekly play tournament".split())
     words = set(norm(row["event_name"]).split()) - stop
