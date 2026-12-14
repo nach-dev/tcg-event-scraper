@@ -64,7 +64,7 @@ def extract(payload):
         except ValueError:
             continue
         result.append(dict(game=game,url="https://www.bandai-tcg-plus.com/event/"+str(eid),
-            text=f"{title} Raven Forge Games {dt:%Y-%m-%d} {dt:%H:%M} {dt:%I:%M %p}",label=title))
+            text=f"{title} Raven Forge Games {dt:%Y-%m-%d} {dt:%H:%M} {dt:%I:%M %p}",label=title,application_open=pick("applicationopen") if isinstance(pick("applicationopen"),bool) else None))
     return result
 
 async def scan_bandai(browser,url):
