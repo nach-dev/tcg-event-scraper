@@ -161,6 +161,10 @@ async def build():
     rows = await calendar_rows()  # fail rather than overwrite with empty on network error
     if not rows:
         raise RuntimeError("Calendar returned no upcoming events; preserving previous feed")
+    out = Path("site/data/raven-forge-events.json")
+    previous = {}
+    if out.exists():
+        previous = {r["calendar_event_id"]: r for r in orjson.loads(out.read_bytes()).get("events", [])}
     groups = {}
     for g,u in SOURCES.items():
         groups.setdefault(u, []).append(g)
@@ -176,6 +180,7 @@ async def build():
                     all_candidates.extend(result)
         finally:
             await browser.close()
+    failed_games = {g for d in diagnostics if d["status"] == "error" or d["candidate_count"] == 0 for g in d["games"]}
     for row in rows:
         row["registration_options"] = []
         if not row["registration_url"]:
@@ -192,6 +197,14 @@ async def build():
         if row["registration_url"]:
             c = next((c for c in all_candidates if c["url"] == row["registration_url"]),{})
             row["registration_options"] = [dict(url=row["registration_url"],label=c.get("label","View Event Details"),application_open=c.get("application_open"))]
+        old = previous.get(row["calendar_event_id"], {})
+        if row["game_type"] in failed_games and row["match_status"] == "unmatched" and old.get("event_name") == row["event_name"] and old.get("game_type") == row["game_type"]:
+            options = old.get("registration_options", [])
+            if options and all(direct(o["url"], row["game_type"]) for o in options):
+                row["registration_options"] = [dict(o, application_open=None) for o in options]
+                row["registration_url"] = old.get("registration_url") if len(options) == 1 and old.get("registration_url") == options[0]["url"] else None
+                row["match_status"] = "cached_event" if len(options) == 1 else "multiple_events"
+                row["registration_stale"] = True
         row["button_url"] = row["registration_url"] or row["fallback_url"]
         row["button_label"] = "Register to Play" if len(row["registration_options"]) == 1 and row["registration_options"][0]["application_open"] is True else "View Event Details" if row["registration_url"] else "Find Event" if row["fallback_url"] else None
     rows.sort(key=lambda r:(r["event_date"],r["start_time"] or "",r["event_name"]))
