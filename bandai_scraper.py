@@ -129,7 +129,15 @@ async def scan_bandai(browser,url):
                 # Operator explicitly authorized the setup acknowledgment.
                 consent = session.get_by_role("checkbox",name=re.compile(r"I accept Privacy Policy and Terms of Service",re.I))
                 if await consent.count() == 1:
-                    await consent.check(timeout=10000)
+                    try:
+                        await consent.check(timeout=4000)
+                    except Exception:
+                        # Custom-styled inputs may be covered by their visible label.
+                        label = session.locator("label").filter(has_text=re.compile(r"I accept Privacy Policy and Terms of Service",re.I))
+                        if await label.count() == 1 and not await consent.is_checked():
+                            await label.click(timeout=8000)
+                    if not await consent.is_checked():
+                        raise RuntimeError("Bandai setup acknowledgment not checked")
                     print("Bandai setup acknowledgment checked:",await consent.is_checked())
                 else:
                     print("Bandai acknowledgment control not uniquely identified")
