@@ -23,8 +23,8 @@ def extract(payload):
         d = flatten(raw)
         def pick(*keys):
             return next((d[k] for k in keys if k in d and d[k] is not None), None)
-        eid = pick("eventid", "eventdetailid", "tournamentid")
-        title = pick("eventname", "eventtitle", "tournamentname", "title", "name")
+        eid = pick("eventid", "eventdetailid", "tournamentid", "id")
+        title = pick("eventname", "eventtitle", "tournamentname", "eventseriestitle", "title", "name")
         org = pick("organizerid", "organizationid", "organizer")
         host = pick("organizername", "storename", "organizationname")
         if isinstance(org, dict):
@@ -33,12 +33,14 @@ def extract(payload):
             org = nested.get("id") or nested.get("organizerid")
         if str(org) != "1744" and "raven forge" not in str(host).lower():
             continue
+        if pick("iscanceled") in (True, 1, "1", "true"):
+            continue
         if not eid or not re.fullmatch(r"\d+", str(eid)) or not isinstance(title,str):
             continue
         label = str(pick("gamename","gametitle","game","titleName".lower()) or "") + " " + title
-        if "gundam" in label.lower():
+        if "gundam" in label.lower() or str(pick("gametitleid")) == "16":
             game = "Gundam Card Game"
-        elif "one piece" in label.lower():
+        elif "one piece" in label.lower() or str(pick("gametitleid")) == "4":
             game = "One Piece"
         else:
             continue
@@ -47,8 +49,17 @@ def extract(payload):
             continue
         try:
             dt = datetime.fromisoformat(start.replace("Z","+00:00"))
-            if dt.tzinfo is None or "T" not in start and " " not in start:
+            if "T" not in start and " " not in start:
                 continue
+            if dt.tzinfo is None:
+                zone = pick("timezone")
+                if not isinstance(zone,str):
+                    continue
+                try:
+                    dt = dt.replace(tzinfo=ZoneInfo(zone))
+                except Exception:
+                    print("Bandai unrecognized event timezone:",zone)
+                    continue
             dt = dt.astimezone(ZoneInfo("America/New_York"))
         except ValueError:
             continue
@@ -74,6 +85,10 @@ async def scan_bandai(browser,url):
                 print("Bandai search validation:",str(data.get("validations",{}))[:2000] if isinstance(data,dict) else "unexpected response")
             rows = extract(data)
             found.extend(rows)
+            if p.path == "/api/user/event/list" and response.status == 200:
+                for item in records(data):
+                    if str(item.get("organizer_id")) == "1744":
+                        print("Bandai Raven Forge record:", {k:item.get(k) for k in ("id","event_series_title","game_title_id","start_datetime","timezone")})
             keys = sorted({k for r in list(records(data))[:30] for k in r.keys()})[:80]
             print("Bandai response",p.hostname,p.path,response.status,"keys:",keys,"matches:",len(rows))
         except Exception as exc:
@@ -143,6 +158,8 @@ async def scan_bandai(browser,url):
                 print("Bandai page excerpt:",(await session.locator("body").inner_text())[:2500])
                 if tasks:
                     await asyncio.gather(*tasks,return_exceptions=True)
+            except Exception as exc:
+                print("Bandai game session error:",title,type(exc).__name__,str(exc)[:500])
             finally:
                 await session.close()
         print("Bandai page title:",await page.title())
