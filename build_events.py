@@ -111,64 +111,6 @@ def main() -> None:
         orjson.dumps(dict(grouped), option=orjson.OPT_INDENT_2)
     )
 
-    raven_forge_rows = []
-    for event in raven_forge_events:
-        raven_forge_rows.append(
-            {
-                "game_type": event.game,
-                "event_type": event.event_type,
-                "event_name": event.title,
-                "event_date": event.start_date,
-                "event_date_display": display_date(event.start_date, event.notes),
-                "event_time_display": event.start_time,
-                "event_description": event.notes,
-                "source_site": event.source,
-                "source_url": event.url,
-                "location_text": event.location_text,
-                "verified_store": True,
-            }
-        )
-
-    raven_forge_feed = {
-        "store": {
-            "name": RAVEN_FORGE_NAME,
-            "address": RAVEN_FORGE_ADDRESS,
-            "city": "Sanford",
-            "state": "NC",
-        },
-        "sources": [
-            {
-                "game_type": "Disney Lorcana",
-                "status": "connected",
-                "url": RAVEN_FORGE_LORCANA_URL,
-            },
-            {
-                "game_type": "Magic: The Gathering",
-                "status": "connected",
-                "url": RAVEN_FORGE_MAGIC_URL,
-            },
-            {
-                "game_type": "Pokémon",
-                "status": "connected",
-                "url": raven_forge_pokemon_url(),
-            },
-            {
-                "game_type": "One Piece",
-                "status": "connected_calendar",
-                "url": RAVEN_FORGE_CALENDAR_URL,
-            },
-            {
-                "game_type": "Gundam Card Game",
-                "status": "connected_calendar",
-                "url": RAVEN_FORGE_CALENDAR_URL,
-            },
-        ],
-        "events": raven_forge_rows,
-    }
-    (out_dir / "raven-forge-events.json").write_bytes(
-        orjson.dumps(raven_forge_feed, option=orjson.OPT_INDENT_2)
-    )
-
     with (out_dir / "events-verification.csv").open(
         "w", newline="", encoding="utf-8"
     ) as f:
@@ -194,7 +136,7 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(rows)
 
-    print(f"Wrote {len(rows)} global rows and {len(raven_forge_rows)} Raven Forge rows")
+    print(f"Wrote {len(rows)} global rows")
 
 
 if __name__ == "__main__":
