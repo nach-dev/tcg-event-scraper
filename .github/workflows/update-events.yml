@@ -29,6 +29,7 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: Test Challonge API access
+        if: github.event_name == 'workflow_dispatch'
         env:
           CHALLONGE_API_KEY: ${{ secrets.CHALLONGE_API_KEY }}
         run: python challonge_api_probe.py
