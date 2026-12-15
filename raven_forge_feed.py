@@ -38,7 +38,7 @@ def game(s):
         (r"\bdice throne\b", "Dice Throne"), (r"\bone piece\b", "One Piece"), (r"\bgundam\b", "Gundam Card Game"),
         (r"\blorcana\b", "Disney Lorcana"), (r"\bpokemon\b", "Pokémon"),
         (r"\briftbound\b|\bnexus night\b", "Riftbound"),
-        (r"\bd d\b|\bdungeons\b|\badventurers league\b", "Dungeons & Dragons"),
+        (r"\bd d\b|\bdnd\b|\bdungeons\b|\badventurers league\b", "Dungeons & Dragons"),
         (r"\bmagic\b|\bmtg\b|\bcommander\b|\bcedh\b|\bmodern\b|\bpauper\b|\bstandard\b|\brcq\b", "Magic: The Gathering"),
     ]:
         if re.search(pattern, n):
@@ -164,6 +164,8 @@ def matches(row, c):
         words = set(norm(row["event_name"]).split()) - {"riftbound","night","nights","weekly","event"}
         return direct(c["url"], c["game"]) and "raven forge" in norm(c["text"]) and bool(words) and words.issubset(set(norm(c["text"]).split()))
     if c["game"] == "Pokémon":
+        return direct(c["url"], c["game"]) and "raven forge" in norm(c["text"])
+    if c["game"] == "Dungeons & Dragons":
         return direct(c["url"], c["game"]) and "raven forge" in norm(c["text"])
     # Require meaningful title agreement, not just same game and time.
     stop = set("the a an event games game tcg card raven forge weekly play tournament".split())
