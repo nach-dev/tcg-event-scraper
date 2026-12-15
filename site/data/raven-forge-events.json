@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T23:50:15.211460-05:00",
+  "generated_at": "2026-12-14T23:56:19.823453-05:00",
   "timezone": "America/New_York",
   "store": {
     "name": "Raven Forge Games",
@@ -159,7 +159,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.206260-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.796064-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952325",
       "button_label": "View Event Details"
     },
@@ -237,7 +237,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.190059-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.804182-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1221245",
       "button_label": "View Event Details"
     },
@@ -272,7 +272,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.208921-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.792840-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "button_label": "Find Event"
     },
@@ -350,7 +350,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.196653-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.799764-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117243272911581503",
       "button_label": "View Event Details"
     },
@@ -507,7 +507,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.210765-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.823219-05:00",
       "button_url": "https://challonge.com/ybvm9mq6",
       "button_label": "View Event Details"
     },
@@ -688,7 +688,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.200307-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.812300-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1227892",
       "button_label": "View Event Details"
     },
@@ -742,7 +742,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.210155-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.820489-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117134622615945248",
       "button_label": "View Event Details"
     },
@@ -803,7 +803,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.210902-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.822206-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7410855",
       "button_label": "View Event Details"
     },
@@ -1049,7 +1049,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.206521-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.796430-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952326",
       "button_label": "View Event Details"
     },
@@ -1127,7 +1127,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.190823-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.805066-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1231900",
       "button_label": "View Event Details"
     },
@@ -1157,7 +1157,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.209044-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.793228-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952657",
       "button_label": "View Event Details"
     },
@@ -1235,7 +1235,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.196966-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.800229-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117243273684026317",
       "button_label": "View Event Details"
     },
@@ -1385,7 +1385,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.201049-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.813334-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1238219",
       "button_label": "View Event Details"
     },
@@ -1439,7 +1439,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.210402-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.822551-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952332",
       "button_label": "View Event Details"
     },
@@ -1637,7 +1637,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.206790-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.796768-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952327",
       "button_label": "View Event Details"
     },
@@ -1715,7 +1715,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.191568-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.805933-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1242250",
       "button_label": "View Event Details"
     },
@@ -1745,7 +1745,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.209162-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.793572-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952658",
       "button_label": "View Event Details"
     },
@@ -2135,7 +2135,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.201822-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.814395-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1248393",
       "button_label": "View Event Details"
     },
@@ -2453,7 +2453,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.192332-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.806794-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1253503",
       "button_label": "View Event Details"
     },
@@ -2867,7 +2867,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.202606-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.815482-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087262",
       "button_label": "View Event Details"
     },
@@ -3185,7 +3185,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.193104-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.807669-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1263619",
       "button_label": "View Event Details"
     },
@@ -3575,7 +3575,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.203364-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.816604-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1271325",
       "button_label": "View Event Details"
     },
@@ -3941,7 +3941,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.193969-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.808554-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1279219",
       "button_label": "View Event Details"
     },
@@ -4355,7 +4355,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.204140-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.817741-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1288403",
       "button_label": "View Event Details"
     },
@@ -4385,7 +4385,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.211359-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.822847-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117571720906256150",
       "button_label": "View Event Details"
     },
@@ -4415,7 +4415,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.211028-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.821121-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/8863867",
       "button_label": "View Event Details"
     },
@@ -4685,7 +4685,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.194759-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.809435-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1295425",
       "button_label": "View Event Details"
     },
@@ -5075,7 +5075,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.204766-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.818819-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1304120",
       "button_label": "View Event Details"
     },
@@ -5465,7 +5465,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.195504-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.810339-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1310466",
       "button_label": "View Event Details"
     },
@@ -5879,7 +5879,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.205525-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.819931-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087275",
       "button_label": "View Event Details"
     },
@@ -6197,7 +6197,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T23:50:15.196264-05:00",
+      "registration_verified_at": "2026-12-14T23:56:19.811208-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087285",
       "button_label": "View Event Details"
     },
