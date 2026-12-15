@@ -11,6 +11,7 @@ from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright
 from scrapers import fetch_html, RAVEN_FORGE_CALENDAR_ICS_URL, raven_forge_pokemon_url
 from bandai_scraper import scan_bandai
+from pokemon_scraper import scan_pokemon, is_detail as pokemon_detail
 from icalendar import Calendar
 from recurring_ical_events import of
 
@@ -52,7 +53,7 @@ def direct(url, g):
     if g in ("One Piece", "Gundam Card Game"):
         return h in ("www.bandai-tcg-plus.com", "bandai-tcg-plus.com") and bool(re.search(r"/event/[a-z0-9-]+", path) or q.get("event_id"))
     if g == "Pokémon":
-        return h == "events.pokemon.com" and bool(q.get("EventDetailGUID") or re.search(r"/eventdetail/[a-z0-9-]+", path))
+        return pokemon_detail(url)
     if g == "Disney Lorcana":
         return h == "tcg.ravensburgerplay.com" and bool(re.search(r"/events/[a-z0-9-]+", path))
     if g == "Riftbound":
@@ -99,6 +100,8 @@ async def calendar_rows():
 async def candidates(browser, url, games):
     if url == BANDAI:
         return await scan_bandai(browser, url)
+    if games == ["Pokémon"]:
+        return await scan_pokemon(browser, url)
     page = await browser.new_page(locale="en-US", timezone_id="America/New_York")
     try:
         await page.goto(url, wait_until="domcontentloaded", timeout=45000)
@@ -151,6 +154,8 @@ def matches(row, c):
     if c["game"] == "Riftbound":
         words = set(norm(row["event_name"]).split()) - {"riftbound","night","nights","weekly","event"}
         return direct(c["url"], c["game"]) and "raven forge" in norm(c["text"]) and bool(words) and words.issubset(set(norm(c["text"]).split()))
+    if c["game"] == "Pokémon":
+        return direct(c["url"], c["game"]) and "raven forge" in norm(c["text"])
     # Require meaningful title agreement, not just same game and time.
     stop = set("the a an event games game tcg card raven forge weekly play tournament".split())
     words = set(norm(row["event_name"]).split()) - stop
