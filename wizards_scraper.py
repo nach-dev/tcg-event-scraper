@@ -59,11 +59,12 @@ async def scan_wizards(browser,url,classify):
                 print("Wizards visible text:",body[:4500])
                 if re.search(r"verify you are human|additional security check|access denied",body,re.I):
                     raise RuntimeError("Wizards security challenge")
-                links=await frame.locator("a[href]").evaluate_all("""els=>els.map(a=>{let card=a;for(let i=0;i<6&&card.parentElement;i++){if(card.innerText.length>80&&card.innerText.length<900)break;card=card.parentElement;}return {url:a.href,text:card.innerText,label:a.innerText};})""")
+                links=await frame.locator("a[href]").evaluate_all("""els=>els.map(a=>{let card=a;for(let i=0;i<6&&card.parentElement;i++){if(/\\bRaven Forge Games\\b/i.test(card.innerText)&&/\\b(?:AM|PM)\\b/i.test(card.innerText)&&card.innerText.length<500)break;card=card.parentElement;}return {url:a.href,text:card.innerText,label:a.innerText};})""")
                 for link in links:
                     if not is_detail(link["url"]): continue
                     print("Wizards detail candidate:",link["url"],repr(link["text"][:900]))
-                    if "raven forge" not in link["text"].lower() or len(link["text"])>900: continue
+                    if "raven forge" not in link["text"].lower() or len(link["text"])>500: continue
+                    if len(re.findall(r"\\b\\d{1,2}:\\d{2}\\s*[AP]M\\b",link["text"],re.I)) != 1: continue
                     g=classify(link["text"])
                     if g in ("Magic: The Gathering","Dungeons & Dragons"):
                         found.append(dict(game=g,**link))
