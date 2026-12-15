@@ -11,6 +11,7 @@ from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright
 from scrapers import fetch_html, RAVEN_FORGE_CALENDAR_ICS_URL, raven_forge_pokemon_url
 from bandai_scraper import scan_bandai
+from wizards_scraper import scan_wizards, is_detail as wizards_detail
 from pokemon_scraper import scan_pokemon, is_detail as pokemon_detail
 from icalendar import Calendar
 from recurring_ical_events import of
@@ -49,7 +50,7 @@ def direct(url, g):
     h, path = p.hostname, p.path.lower()
     q = parse_qs(p.query)
     if g in ("Magic: The Gathering", "Dungeons & Dragons"):
-        return h == "locator.wizards.com" and bool(re.search(r"/event/[a-z0-9-]+", path))
+        return wizards_detail(url)
     if g in ("One Piece", "Gundam Card Game"):
         return h in ("www.bandai-tcg-plus.com", "bandai-tcg-plus.com") and bool(re.search(r"/event/[a-z0-9-]+", path) or q.get("event_id"))
     if g == "Pokémon":
@@ -98,6 +99,8 @@ async def calendar_rows():
     return list({r["calendar_event_id"]:r for r in rows}.values())
 
 async def candidates(browser, url, games):
+    if url == WIZARDS:
+        return await scan_wizards(browser, url, game)
     if url == BANDAI:
         return await scan_bandai(browser, url)
     if games == ["Pokémon"]:
