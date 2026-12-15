@@ -11,6 +11,7 @@ from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright
 from scrapers import fetch_html, RAVEN_FORGE_CALENDAR_ICS_URL, raven_forge_pokemon_url
 from bandai_scraper import scan_bandai
+from challonge_scraper import scan_challonge, is_detail as challonge_detail, COMMUNITY as CHALLONGE
 from wizards_scraper import scan_wizards, is_detail as wizards_detail
 from pokemon_scraper import scan_pokemon, is_detail as pokemon_detail
 from icalendar import Calendar
@@ -20,6 +21,7 @@ TZ = ZoneInfo("America/New_York")
 BANDAI = "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games"
 WIZARDS = "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1"
 SOURCES = {
+    "Dice Throne": CHALLONGE,
     "Magic: The Gathering": WIZARDS, "Dungeons & Dragons": WIZARDS,
     "Pokémon": raven_forge_pokemon_url(), "One Piece": BANDAI,
     "Gundam Card Game": BANDAI,
@@ -33,7 +35,7 @@ def norm(s):
 def game(s):
     n = norm(s)
     for pattern, name in [
-        (r"\bone piece\b", "One Piece"), (r"\bgundam\b", "Gundam Card Game"),
+        (r"\bdice throne\b", "Dice Throne"), (r"\bone piece\b", "One Piece"), (r"\bgundam\b", "Gundam Card Game"),
         (r"\blorcana\b", "Disney Lorcana"), (r"\bpokemon\b", "Pokémon"),
         (r"\briftbound\b|\bnexus night\b", "Riftbound"),
         (r"\bd d\b|\bdungeons\b|\badventurers league\b", "Dungeons & Dragons"),
@@ -53,6 +55,8 @@ def direct(url, g):
         return wizards_detail(url)
     if g in ("One Piece", "Gundam Card Game"):
         return h in ("www.bandai-tcg-plus.com", "bandai-tcg-plus.com") and bool(re.search(r"/event/[a-z0-9-]+", path) or q.get("event_id"))
+    if g == "Dice Throne":
+        return challonge_detail(url)
     if g == "Pokémon":
         return pokemon_detail(url)
     if g == "Disney Lorcana":
@@ -99,6 +103,8 @@ async def calendar_rows():
     return list({r["calendar_event_id"]:r for r in rows}.values())
 
 async def candidates(browser, url, games):
+    if url == CHALLONGE:
+        return await scan_challonge(browser, url)
     if url == WIZARDS:
         return await scan_wizards(browser, url, game)
     if url == BANDAI:
@@ -192,6 +198,8 @@ async def build():
     for g in ("One Piece","Gundam Card Game"):
         if not any(c["game"] == g for c in all_candidates):
             failed_games.add(g)
+    # User supplied tournament page and screenshot confirmed this exact occurrence.
+    all_candidates.append(dict(game="Dice Throne",url="https://challonge.com/ybvm9mq6",label="Dice Throne Weekly Play & Learn to Play",text="Dice Throne Weekly Play Learn to Play Raven Forge Games 2026-12-17 19:00"))
     for row in rows:
         row["registration_options"] = []
         if not row["registration_url"]:
