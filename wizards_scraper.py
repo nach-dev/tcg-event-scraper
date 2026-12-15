@@ -64,7 +64,7 @@ async def scan_wizards(browser,url,classify):
                     if not is_detail(link["url"]): continue
                     print("Wizards detail candidate:",link["url"],repr(link["text"][:900]))
                     if "raven forge" not in link["text"].lower() or len(link["text"])>500: continue
-                    if len(re.findall(r"\\b\\d{1,2}:\\d{2}\\s*[AP]M\\b",link["text"],re.I)) != 1: continue
+                    if len(re.findall(r"\b\d{1,2}:\d{2}\s*[AP]M\b",link["text"],re.I)) != 1: continue
                     g=classify(link["text"])
                     if g in ("Magic: The Gathering","Dungeons & Dragons"):
                         found.append(dict(game=g,**link))
