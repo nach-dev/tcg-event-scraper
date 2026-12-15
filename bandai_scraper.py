@@ -98,7 +98,10 @@ async def scan_bandai(browser,url):
         await page.goto(url,wait_until="domcontentloaded",timeout=45000)
         await page.wait_for_timeout(15000)
         # Isolate each game in its own browser session.
-        for title in ("ONE PIECE CARD GAME (English)", "GUNDAM CARD GAME (English)"):
+        for title in ("ONE PIECE CARD GAME (English)", "GUNDAM CARD GAME (English)", "ONE PIECE CARD GAME (English)", "GUNDAM CARD GAME (English)"):
+            expected = "One Piece" if title.startswith("ONE PIECE") else "Gundam Card Game"
+            if any(r["game"] == expected for r in found):
+                continue
             session = await browser.new_page(locale="en-US",timezone_id="America/New_York")
             session.on("response",lambda response:tasks.append(asyncio.create_task(inspect(response))))
             try:
