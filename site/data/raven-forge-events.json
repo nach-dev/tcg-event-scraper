@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T19:35:19.216982-05:00",
+  "generated_at": "2026-12-14T23:26:52.370866-05:00",
   "timezone": "America/New_York",
   "store": {
     "name": "Raven Forge Games",
@@ -24,7 +24,7 @@
       ],
       "url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
       "status": "scanned",
-      "candidate_count": 4
+      "candidate_count": 0
     },
     {
       "games": [
@@ -159,7 +159,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.193008-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.352685-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952325",
       "button_label": "View Event Details"
     },
@@ -237,7 +237,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.205708-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.362776-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1221245",
       "button_label": "View Event Details"
     },
@@ -272,7 +272,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.211067-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.367972-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "button_label": "Find Event"
     },
@@ -350,7 +350,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.195422-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.360054-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117243272911581503",
       "button_label": "View Event Details"
     },
@@ -467,7 +467,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11587448",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
       "registration_options": [
         {
@@ -477,6 +477,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:35:19.213425-05:00",
+      "registration_stale": true,
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11587448",
       "button_label": "View Event Details"
     },
@@ -506,7 +507,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.212079-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.369059-05:00",
       "button_url": "https://challonge.com/ybvm9mq6",
       "button_label": "View Event Details"
     },
@@ -599,7 +600,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12485194",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
       "registration_options": [
         {
@@ -609,6 +610,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:35:19.191545-05:00",
+      "registration_stale": true,
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12485194",
       "button_label": "View Event Details"
     },
@@ -686,7 +688,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.200290-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.355126-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1227892",
       "button_label": "View Event Details"
     },
@@ -740,7 +742,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.210926-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.370448-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117134622615945248",
       "button_label": "View Event Details"
     },
@@ -761,7 +763,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11876268",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
       "registration_options": [
         {
@@ -771,6 +773,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:35:19.215709-05:00",
+      "registration_stale": true,
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11876268",
       "button_label": "View Event Details"
     },
@@ -800,7 +803,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.214805-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.369758-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7410855",
       "button_label": "View Event Details"
     },
@@ -975,7 +978,7 @@
     {
       "calendar_event_id": "5se89dlui3ce9srra69vl4h52f@google.com:2026-12-21T18:00:00-05:00",
       "event_name": "Ladies Night DnD",
-      "game_type": "Community Event",
+      "game_type": "Dungeons & Dragons",
       "event_type": "Play - Store Calendar",
       "event_date": "2026-12-21",
       "event_date_display": "Dec 21, 2026",
@@ -990,11 +993,11 @@
       "verified_store": true,
       "registration_url": null,
       "match_status": "unmatched",
-      "fallback_url": null,
+      "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
       "registration_options": [],
       "registration_verified_at": null,
-      "button_url": null,
-      "button_label": null
+      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "ldmoin32rhqs7vjhr9bgd8ohsl_R20251230T000000@google.com:2026-12-21T19:00:00-05:00",
@@ -1046,7 +1049,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.193253-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.352933-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952326",
       "button_label": "View Event Details"
     },
@@ -1124,7 +1127,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.206301-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.363381-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1231900",
       "button_label": "View Event Details"
     },
@@ -1154,7 +1157,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.211177-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.368091-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952657",
       "button_label": "View Event Details"
     },
@@ -1232,7 +1235,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.195711-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.360311-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117243273684026317",
       "button_label": "View Event Details"
     },
@@ -1382,7 +1385,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.200914-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.355728-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1238219",
       "button_label": "View Event Details"
     },
@@ -1436,7 +1439,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.205063-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.370237-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952332",
       "button_label": "View Event Details"
     },
@@ -1634,7 +1637,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.193466-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.353176-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952327",
       "button_label": "View Event Details"
     },
@@ -1712,7 +1715,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.206908-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.363979-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1242250",
       "button_label": "View Event Details"
     },
@@ -1742,7 +1745,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.211283-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.368195-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952658",
       "button_label": "View Event Details"
     },
@@ -2132,7 +2135,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.201533-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.356351-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1248393",
       "button_label": "View Event Details"
     },
@@ -2307,7 +2310,7 @@
     {
       "calendar_event_id": "5se89dlui3ce9srra69vl4h52f@google.com:2027-01-04T18:00:00-05:00",
       "event_name": "Ladies Night DnD",
-      "game_type": "Community Event",
+      "game_type": "Dungeons & Dragons",
       "event_type": "Play - Store Calendar",
       "event_date": "2027-01-04",
       "event_date_display": "Jan 04, 2027",
@@ -2322,11 +2325,11 @@
       "verified_store": true,
       "registration_url": null,
       "match_status": "unmatched",
-      "fallback_url": null,
+      "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
       "registration_options": [],
       "registration_verified_at": null,
-      "button_url": null,
-      "button_label": null
+      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "ldmoin32rhqs7vjhr9bgd8ohsl_R20251230T000000@google.com:2027-01-04T19:00:00-05:00",
@@ -2450,7 +2453,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.207525-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.364602-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1253503",
       "button_label": "View Event Details"
     },
@@ -2864,7 +2867,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.202066-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.356985-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087262",
       "button_label": "View Event Details"
     },
@@ -3182,7 +3185,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.208148-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.365242-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1263619",
       "button_label": "View Event Details"
     },
@@ -3572,7 +3575,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.202724-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.357634-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1271325",
       "button_label": "View Event Details"
     },
@@ -3795,7 +3798,7 @@
     {
       "calendar_event_id": "5se89dlui3ce9srra69vl4h52f@google.com:2027-01-18T18:00:00-05:00",
       "event_name": "Ladies Night DnD",
-      "game_type": "Community Event",
+      "game_type": "Dungeons & Dragons",
       "event_type": "Play - Store Calendar",
       "event_date": "2027-01-18",
       "event_date_display": "Jan 18, 2027",
@@ -3810,11 +3813,11 @@
       "verified_store": true,
       "registration_url": null,
       "match_status": "unmatched",
-      "fallback_url": null,
+      "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
       "registration_options": [],
       "registration_verified_at": null,
-      "button_url": null,
-      "button_label": null
+      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "ldmoin32rhqs7vjhr9bgd8ohsl_R20251230T000000@google.com:2027-01-18T19:00:00-05:00",
@@ -3938,7 +3941,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.208775-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.365859-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1279219",
       "button_label": "View Event Details"
     },
@@ -4352,7 +4355,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.203366-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.358481-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1288403",
       "button_label": "View Event Details"
     },
@@ -4382,7 +4385,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.216231-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.369959-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117571720906256150",
       "button_label": "View Event Details"
     },
@@ -4412,7 +4415,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.216441-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.369646-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/8863867",
       "button_label": "View Event Details"
     },
@@ -4682,7 +4685,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.209393-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.366493-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1295425",
       "button_label": "View Event Details"
     },
@@ -5072,7 +5075,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.204007-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.359121-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1304120",
       "button_label": "View Event Details"
     },
@@ -5319,7 +5322,7 @@
     {
       "calendar_event_id": "5se89dlui3ce9srra69vl4h52f@google.com:2027-02-01T18:00:00-05:00",
       "event_name": "Ladies Night DnD",
-      "game_type": "Community Event",
+      "game_type": "Dungeons & Dragons",
       "event_type": "Play - Store Calendar",
       "event_date": "2027-02-01",
       "event_date_display": "Feb 01, 2027",
@@ -5334,11 +5337,11 @@
       "verified_store": true,
       "registration_url": null,
       "match_status": "unmatched",
-      "fallback_url": null,
+      "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
       "registration_options": [],
       "registration_verified_at": null,
-      "button_url": null,
-      "button_label": null
+      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
+      "button_label": "Find Event"
     },
     {
       "calendar_event_id": "ldmoin32rhqs7vjhr9bgd8ohsl_R20251230T000000@google.com:2027-02-01T19:00:00-05:00",
@@ -5462,7 +5465,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.210016-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.367126-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1310466",
       "button_label": "View Event Details"
     },
@@ -5876,7 +5879,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.204645-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.359753-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087275",
       "button_label": "View Event Details"
     },
@@ -6194,7 +6197,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:35:19.210630-05:00",
+      "registration_verified_at": "2026-12-14T23:26:52.367747-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087285",
       "button_label": "View Event Details"
     },
