@@ -1,5 +1,8 @@
 """Inspect the public Pokemon store locator and collect observed event detail links."""
 import asyncio
+import httpx
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin
 import re
 from urllib.parse import urlparse, parse_qs
 from datetime import datetime
@@ -10,9 +13,11 @@ STORE = "f6cba702-09c8-c1d4-cf12-ad908a8096fd"
 def is_detail(url):
     p = urlparse(url)
     q = {k.lower():v for k,v in parse_qs(p.query).items()}
+    if p.scheme == "https" and p.hostname in ("www.pokemon.com", "pokemon.com") and re.fullmatch(r"/us/pokemon-trainer-club/play-pokemon-tournaments/\d{2}-\d{2}-\d+/?", p.path):
+        return True
     return p.scheme == "https" and p.hostname == "events.pokemon.com" and bool(q.get("eventdetailguid") or re.search(r"/eventdetail/[a-z0-9-]+",p.path,re.I))
 
-async def scan_pokemon(browser,url):
+async def scan_official_pokemon(browser,url):
     page = await browser.new_page(locale="en-US",timezone_id="America/New_York")
     tasks = []
     found = []
@@ -66,7 +71,7 @@ async def scan_pokemon(browser,url):
                     return {url:a.href,text:card.innerText,label:a.innerText};
                 })""")
                 for link in links:
-                    if is_detail(link["url"]) and len(link["text"])<900:
+                    if is_detail(link["url"]) and len(link["text"])<900 and "raven forge" in link["text"].lower():
                         print("Pokemon detail candidate:",link["url"],repr(link["text"]))
                         found.append(dict(game="Pokémon",url=link["url"],label=link["label"],text=link["text"]+" Raven Forge Games"))
                 print("Pokemon controls:",await frame.locator("button:visible, [role=button]:visible").all_inner_texts())
@@ -76,3 +81,55 @@ async def scan_pokemon(browser,url):
         return list({(r["url"],r["text"]):r for r in found}.values())
     finally:
         await page.close()
+
+LOST_ZONE = "https://lostzoneleague.com/stores/raven-forge-games-sanford-nc"
+
+async def scan_lost_zone():
+    found = []
+    async with httpx.AsyncClient(timeout=20, follow_redirects=True) as client:
+        r = await client.get(LOST_ZONE)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+        heading = soup.find("h1")
+        if not heading or "raven forge games" not in heading.get_text(" ", strip=True).lower():
+            return []
+        links = sorted({urljoin(LOST_ZONE, a["href"]) for a in soup.select("a[href]")
+                        if re.fullmatch(r"/local/event/\d+/?", a["href"])})
+        for link in links[:30]:
+            try:
+                await asyncio.sleep(1)
+                detail = await client.get(link)
+                detail.raise_for_status()
+                doc = BeautifulSoup(detail.text, "html.parser")
+                h = doc.find("h1")
+                title = h.get_text(" ", strip=True) if h else ""
+                if "raven forge games" not in title.lower():
+                    continue
+                body = " ".join(doc.stripped_strings)
+                if "132 S Steele St" not in body or "Sanford" not in body:
+                    continue
+                m = re.search(r"\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s+([A-Za-z]+ \d{1,2}, \d{4})\s+at\s+(\d{1,2}:\d{2}\s*[AP]M)", body, re.I)
+                if not m:
+                    continue
+                dt = datetime.strptime(m.group(1)+" "+m.group(2).upper(), "%B %d, %Y %I:%M %p")
+                if dt.date() < datetime.now(ZoneInfo("America/New_York")).date():
+                    continue
+                urls = {a["href"] for a in doc.select("a[href]") if is_detail(a["href"]) and "event page" in a.get_text(" ", strip=True).lower()}
+                if len(urls) == 1:
+                    official = urls.pop()
+                    found.append(dict(game="Pokémon", url=official, label=title,
+                                      text=f"{title} Raven Forge Games {dt:%Y-%m-%d} {dt:%H:%M}", source="Lost Zone League"))
+                    print("Pokemon alternative candidate:", title, dt.isoformat(), official)
+            except Exception as exc:
+                print("Pokemon alternative detail:", type(exc).__name__)
+    return found
+
+async def scan_pokemon(browser, url):
+    results = await asyncio.gather(scan_official_pokemon(browser, url), scan_lost_zone(), return_exceptions=True)
+    found = []
+    for result in results:
+        if isinstance(result, Exception):
+            print("Pokemon source error:", type(result).__name__)
+        else:
+            found.extend(result)
+    return list({(r["url"], r["text"]): r for r in found}.values())
