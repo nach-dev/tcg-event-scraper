@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T19:11:02.770752-05:00",
+  "generated_at": "2026-12-14T19:20:43.243304-05:00",
   "timezone": "America/New_York",
   "store": {
     "name": "Raven Forge Games",
@@ -33,7 +33,7 @@
       ],
       "url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "status": "scanned",
-      "candidate_count": 10
+      "candidate_count": 0
     },
     {
       "games": [
@@ -142,7 +142,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/7952325",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -152,6 +152,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:11:02.767327-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/7952325",
       "button_label": "View Event Details"
     },
@@ -229,7 +230,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.750070-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.232560-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1221245",
       "button_label": "View Event Details"
     },
@@ -265,6 +266,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:11:02.762850-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "button_label": "Find Event"
     },
@@ -342,7 +344,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.764165-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.239217-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117243272911581503",
       "button_label": "View Event Details"
     },
@@ -660,7 +662,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.756950-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.225912-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1227892",
       "button_label": "View Event Details"
     },
@@ -714,7 +716,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.770279-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.242927-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117134622615945248",
       "button_label": "View Event Details"
     },
@@ -759,7 +761,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/7410855",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -769,6 +771,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:11:02.769561-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/7410855",
       "button_label": "View Event Details"
     },
@@ -1005,7 +1008,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/7952326",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -1015,6 +1018,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:11:02.767588-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/7952326",
       "button_label": "View Event Details"
     },
@@ -1092,7 +1096,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.750836-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.233317-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1231900",
       "button_label": "View Event Details"
     },
@@ -1113,7 +1117,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/7952657",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -1123,6 +1127,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:11:02.762973-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/7952657",
       "button_label": "View Event Details"
     },
@@ -1200,7 +1205,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.764490-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.239596-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117243273684026317",
       "button_label": "View Event Details"
     },
@@ -1350,7 +1355,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.757683-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.226739-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1238219",
       "button_label": "View Event Details"
     },
@@ -1395,7 +1400,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/7952332",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -1405,6 +1410,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:11:02.769685-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/7952332",
       "button_label": "View Event Details"
     },
@@ -1593,7 +1599,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/7952327",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -1603,6 +1609,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:11:02.767825-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/7952327",
       "button_label": "View Event Details"
     },
@@ -1680,7 +1687,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.751583-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.234071-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1242250",
       "button_label": "View Event Details"
     },
@@ -1701,7 +1708,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/7952658",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -1711,6 +1718,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:11:02.763092-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/7952658",
       "button_label": "View Event Details"
     },
@@ -2100,7 +2108,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.758433-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.227570-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1248393",
       "button_label": "View Event Details"
     },
@@ -2418,7 +2426,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.752334-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.234834-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1253503",
       "button_label": "View Event Details"
     },
@@ -2832,7 +2840,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.759189-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.228382-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087262",
       "button_label": "View Event Details"
     },
@@ -3150,7 +3158,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.753121-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.235602-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1263619",
       "button_label": "View Event Details"
     },
@@ -3540,7 +3548,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.760156-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.229191-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1271325",
       "button_label": "View Event Details"
     },
@@ -3906,7 +3914,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.753895-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.236369-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1279219",
       "button_label": "View Event Details"
     },
@@ -4320,7 +4328,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.760983-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.229980-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1288403",
       "button_label": "View Event Details"
     },
@@ -4350,7 +4358,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.769928-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.242443-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117571720906256150",
       "button_label": "View Event Details"
     },
@@ -4371,7 +4379,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/8863867",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -4381,6 +4389,7 @@
         }
       ],
       "registration_verified_at": "2026-12-14T19:11:02.766863-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/8863867",
       "button_label": "View Event Details"
     },
@@ -4650,7 +4659,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.754662-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.237139-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1295425",
       "button_label": "View Event Details"
     },
@@ -5040,7 +5049,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.761743-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.230753-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1304120",
       "button_label": "View Event Details"
     },
@@ -5430,7 +5439,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.755406-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.237904-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1310466",
       "button_label": "View Event Details"
     },
@@ -5844,7 +5853,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.762515-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.231547-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087275",
       "button_label": "View Event Details"
     },
@@ -6162,7 +6171,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-14T19:11:02.756169-05:00",
+      "registration_verified_at": "2026-12-14T19:20:43.238662-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087285",
       "button_label": "View Event Details"
     },
