@@ -28,6 +28,12 @@ jobs:
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
 
+      - name: Test Challonge API access
+        env:
+          CHALLONGE_API_KEY: ${{ secrets.CHALLONGE_API_KEY }}
+        run: python challonge_api_probe.py
+        continue-on-error: true
+
       - name: Build Raven Forge calendar feed
         run: python raven_forge_feed.py
         continue-on-error: true
