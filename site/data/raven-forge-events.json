@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T13:53:56.940372-05:00",
+  "generated_at": "2026-12-15T14:15:05.678913-05:00",
   "timezone": "America/New_York",
   "store": {
     "name": "Raven Forge Games",
@@ -24,7 +24,7 @@
       ],
       "url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
       "status": "scanned",
-      "candidate_count": 20
+      "candidate_count": 126
     },
     {
       "games": [
@@ -131,11 +131,11 @@
       "registration_options": [
         {
           "url": "https://tcg.ravensburgerplay.com/events/1221245",
-          "label": "DEC 15 • 6:00 PM (EST)\nUpcoming\nLorcana Weekly Combat\nRaven Forge Games\n132 South Steele Street, Sanford, NC, 27330, US\nCore Constructed\nWeekly Play (Constructed)\n1 / 32 spots\n$5.00",
+          "label": "DEC 15 • 6:00 PM (EST)\nUpcoming\nLorcana Weekly Combat\nRaven Forge Games\n132 South Steele Street, Sanford, NC, 27330, US\nCore Constructed\nWeekly Play (Constructed)\n2 / 32 spots\n$5.00",
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.882994-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.547549-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1221245",
       "button_label": "View Event Details"
     },
@@ -170,7 +170,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.914898-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.614673-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "button_label": "Find Event"
     },
@@ -224,7 +224,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.921938-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.578354-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12485139",
       "button_label": "View Event Details"
     },
@@ -254,7 +254,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.911261-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.642877-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117243272911581503",
       "button_label": "View Event Details"
     },
@@ -380,7 +380,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.916796-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.618710-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11587448",
       "button_label": "View Event Details"
     },
@@ -410,7 +410,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.932083-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.645543-05:00",
       "button_url": "https://challonge.com/ybvm9mq6",
       "button_label": "View Event Details"
     },
@@ -488,7 +488,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.896670-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.668313-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120233",
       "button_label": "View Event Details"
     },
@@ -518,7 +518,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.892505-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.528848-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12485194",
       "button_label": "View Event Details"
     },
@@ -572,7 +572,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.899007-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.557298-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120429",
       "button_label": "View Event Details"
     },
@@ -602,7 +602,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.904398-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.583727-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1227892",
       "button_label": "View Event Details"
     },
@@ -656,7 +656,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.930976-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.673052-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117134622615945248",
       "button_label": "View Event Details"
     },
@@ -686,7 +686,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.938329-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.675880-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11876268",
       "button_label": "View Event Details"
     },
@@ -716,7 +716,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.921437-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.669466-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7410855",
       "button_label": "View Event Details"
     },
@@ -794,7 +794,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.939163-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.638925-05:00",
       "button_url": "https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008517/",
       "button_label": "View Event Details"
     },
@@ -920,7 +920,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.931169-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.645719-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11587465",
       "button_label": "View Event Details"
     },
@@ -950,7 +950,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.933808-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.648789-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11373725",
       "button_label": "View Event Details"
     },
@@ -980,7 +980,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.928395-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.612609-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952326",
       "button_label": "View Event Details"
     },
@@ -1058,7 +1058,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.884043-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.548396-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1231900",
       "button_label": "View Event Details"
     },
@@ -1088,7 +1088,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.915071-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.614830-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952657",
       "button_label": "View Event Details"
     },
@@ -1142,7 +1142,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.922113-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.578629-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12485140",
       "button_label": "View Event Details"
     },
@@ -1172,7 +1172,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.911702-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.643091-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117243273684026317",
       "button_label": "View Event Details"
     },
@@ -1288,13 +1288,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=12120430",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=12120430",
+          "label": "Casual Commander",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.560247-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=12120430",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "7873a7oes6v6000tvq2uks1q1i_R20250920T170000@google.com:2026-12-26T13:00:00-05:00",
@@ -1322,7 +1328,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.905276-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.584417-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1238219",
       "button_label": "View Event Details"
     },
@@ -1342,13 +1348,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=11876269",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=11876269",
+          "label": "Magic Presents: To Boldly Go Star Trek Sealed League",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.678633-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=11876269",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "5v20q8muvm9t49gesh22rm7eun@google.com:2026-12-26T19:00:00-05:00",
@@ -1376,7 +1388,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.921734-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.669749-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952332",
       "button_label": "View Event Details"
     },
@@ -1540,13 +1552,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=11373726",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=11373726",
+          "label": "Modern Monday",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.651531-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=11373726",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "3ddj0dec3rf0b4odei7uukgb3b@google.com:2026-12-28T19:15:00-05:00",
@@ -1574,7 +1592,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.928693-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.612851-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952327",
       "button_label": "View Event Details"
     },
@@ -1652,7 +1670,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.885144-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.549238-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1242250",
       "button_label": "View Event Details"
     },
@@ -1682,7 +1700,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.915251-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.614982-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952658",
       "button_label": "View Event Details"
     },
@@ -1846,13 +1864,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=11587450",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=11587450",
+          "label": "Weekly Standard Showdown",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.621549-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=11587450",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "2h4dg01uv23h9grec2i1ck4v8v@google.com:2026-12-31T19:30:00-05:00",
@@ -2038,13 +2062,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120431",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120431",
+          "label": "Casual Commander",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.563196-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120431",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "7873a7oes6v6000tvq2uks1q1i_R20250920T170000@google.com:2027-01-02T13:00:00-05:00",
@@ -2072,7 +2102,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.906104-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.585093-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1248393",
       "button_label": "View Event Details"
     },
@@ -2284,13 +2314,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120366",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120366",
+          "label": "Modern Monday",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.654272-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120366",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "3ddj0dec3rf0b4odei7uukgb3b@google.com:2027-01-04T19:15:00-05:00",
@@ -2390,7 +2426,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.886237-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.550075-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1253503",
       "button_label": "View Event Details"
     },
@@ -2602,13 +2638,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=11587451",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=11587451",
+          "label": "Weekly Standard Showdown",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.624393-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=11587451",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "2h4dg01uv23h9grec2i1ck4v8v@google.com:2027-01-07T19:30:00-05:00",
@@ -2746,13 +2788,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120432",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120432",
+          "label": "Casual Commander",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.566146-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120432",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "0004mmius3eslr6s6tab6ti585@google.com:2027-01-09T12:00:00-05:00",
@@ -2770,13 +2818,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12485058",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12485058",
+          "label": "RCQ | 2026-27 Round 3 Standard RCQ",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.672811-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12485058",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "7873a7oes6v6000tvq2uks1q1i_R20250920T170000@google.com:2027-01-09T13:00:00-05:00",
@@ -2804,7 +2858,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.906991-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.585786-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087262",
       "button_label": "View Event Details"
     },
@@ -3016,13 +3070,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120367",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120367",
+          "label": "Modern Monday",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.656987-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120367",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "3ddj0dec3rf0b4odei7uukgb3b@google.com:2027-01-11T19:15:00-05:00",
@@ -3122,7 +3182,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.887401-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.550911-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1263619",
       "button_label": "View Event Details"
     },
@@ -3334,13 +3394,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=11587452",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=11587452",
+          "label": "Weekly Standard Showdown",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.627253-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=11587452",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "2h4dg01uv23h9grec2i1ck4v8v@google.com:2027-01-14T19:30:00-05:00",
@@ -3478,13 +3544,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=12120433",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=12120433",
+          "label": "Casual Commander",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.569087-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=12120433",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "7873a7oes6v6000tvq2uks1q1i_R20250920T170000@google.com:2027-01-16T13:00:00-05:00",
@@ -3512,7 +3584,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.907872-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.586490-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1271325",
       "button_label": "View Event Details"
     },
@@ -3532,13 +3604,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=11753750",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=11753750",
+          "label": "Star Trek Commander Party",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.642648-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=11753750",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "0o0i9cbvercpjigusgc0tsvfp9@google.com:2027-01-16T19:00:00-05:00",
@@ -3638,7 +3716,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.937689-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.644497-05:00",
       "button_url": "https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003856/",
       "button_label": "View Event Details"
     },
@@ -3778,13 +3856,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=12120368",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=12120368",
+          "label": "Modern Monday",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.659741-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=12120368",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "3ddj0dec3rf0b4odei7uukgb3b@google.com:2027-01-18T19:15:00-05:00",
@@ -3884,7 +3968,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.888491-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.551741-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1279219",
       "button_label": "View Event Details"
     },
@@ -4120,13 +4204,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=7&unit=mi&sortBy=date&eventId=12120393",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=7&unit=mi&sortBy=date&eventId=12120393",
+          "label": "Weekly Standard Showdown",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.630093-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=7&unit=mi&sortBy=date&eventId=12120393",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "2h4dg01uv23h9grec2i1ck4v8v@google.com:2027-01-21T19:30:00-05:00",
@@ -4264,13 +4354,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=7&unit=mi&sortBy=date&eventId=12120434",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=7&unit=mi&sortBy=date&eventId=12120434",
+          "label": "Casual Commander",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.572010-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=7&unit=mi&sortBy=date&eventId=12120434",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "7873a7oes6v6000tvq2uks1q1i_R20250920T170000@google.com:2027-01-23T13:00:00-05:00",
@@ -4298,7 +4394,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.908721-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.587161-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1288403",
       "button_label": "View Event Details"
     },
@@ -4328,7 +4424,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.932385-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.589693-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117571720906256150",
       "button_label": "View Event Details"
     },
@@ -4358,7 +4454,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.921585-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.645480-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/8863867",
       "button_label": "View Event Details"
     },
@@ -4522,13 +4618,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120369",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120369",
+          "label": "Modern Monday",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.662473-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120369",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "3ddj0dec3rf0b4odei7uukgb3b@google.com:2027-01-25T19:15:00-05:00",
@@ -4628,7 +4730,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.889568-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.552578-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1295425",
       "button_label": "View Event Details"
     },
@@ -4816,13 +4918,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120394",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120394",
+          "label": "Weekly Standard Showdown",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.632953-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120394",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "21pkecqniujnmmoau4j95ud6up@google.com:2027-01-28T19:00:00-05:00",
@@ -4984,13 +5092,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120435",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120435",
+          "label": "Casual Commander",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.574941-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120435",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "7873a7oes6v6000tvq2uks1q1i_R20250920T170000@google.com:2027-01-30T13:00:00-05:00",
@@ -5018,7 +5132,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.909563-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.587836-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1304120",
       "button_label": "View Event Details"
     },
@@ -5168,7 +5282,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.939904-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.669614-05:00",
       "button_url": "https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003857/",
       "button_label": "View Event Details"
     },
@@ -5308,13 +5422,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=9&unit=mi&sortBy=date&eventId=12120370",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=9&unit=mi&sortBy=date&eventId=12120370",
+          "label": "Modern Monday",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.665197-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=9&unit=mi&sortBy=date&eventId=12120370",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "3ddj0dec3rf0b4odei7uukgb3b@google.com:2027-02-01T19:15:00-05:00",
@@ -5414,7 +5534,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.890623-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.553427-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1310466",
       "button_label": "View Event Details"
     },
@@ -5626,13 +5746,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=9&unit=mi&sortBy=date&eventId=12120395",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=9&unit=mi&sortBy=date&eventId=12120395",
+          "label": "Weekly Standard Showdown",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.635846-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=9&unit=mi&sortBy=date&eventId=12120395",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "2h4dg01uv23h9grec2i1ck4v8v@google.com:2027-02-04T19:30:00-05:00",
@@ -5770,13 +5896,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=10&unit=mi&sortBy=date&eventId=12120436",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=10&unit=mi&sortBy=date&eventId=12120436",
+          "label": "Casual Commander",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.577943-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=10&unit=mi&sortBy=date&eventId=12120436",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "08lh2l3da5q7btoaul8f1fqrid@google.com:2027-02-06T12:00:00-05:00",
@@ -5794,13 +5926,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=10&unit=mi&sortBy=date&eventId=12485059",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=10&unit=mi&sortBy=date&eventId=12485059",
+          "label": "RCQ | 2026-27 Round 3 Standard RCQ",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.582985-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=10&unit=mi&sortBy=date&eventId=12485059",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "7873a7oes6v6000tvq2uks1q1i_R20250920T170000@google.com:2027-02-06T13:00:00-05:00",
@@ -5828,7 +5966,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.910424-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.588527-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087275",
       "button_label": "View Event Details"
     },
@@ -6040,13 +6178,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=10&unit=mi&sortBy=date&eventId=12120371",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=10&unit=mi&sortBy=date&eventId=12120371",
+          "label": "Modern Monday",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.667974-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=10&unit=mi&sortBy=date&eventId=12120371",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "3ddj0dec3rf0b4odei7uukgb3b@google.com:2027-02-08T19:15:00-05:00",
@@ -6146,7 +6290,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-15T13:53:56.891703-05:00",
+      "registration_verified_at": "2026-12-15T14:15:05.554286-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087285",
       "button_label": "View Event Details"
     },
@@ -6334,13 +6478,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=11&unit=mi&sortBy=date&eventId=12120396",
+      "match_status": "matched_event",
       "fallback_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=11&unit=mi&sortBy=date&eventId=12120396",
+          "label": "Weekly Standard Showdown",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2026-12-15T14:15:05.638714-05:00",
+      "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=11&unit=mi&sortBy=date&eventId=12120396",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "2h4dg01uv23h9grec2i1ck4v8v@google.com:2027-02-11T19:30:00-05:00",
