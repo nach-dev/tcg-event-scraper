@@ -202,6 +202,14 @@ async def build():
             failed_games.add(g)
     # User supplied tournament page and screenshot confirmed this exact occurrence.
     all_candidates.append(dict(game="Dice Throne",url="https://challonge.com/ybvm9mq6",label="Dice Throne Weekly Play & Learn to Play",text="Dice Throne Weekly Play Learn to Play Raven Forge Games 2026-12-17 19:00"))
+    # Store-confirmed Challonge links; only match existing calendar occurrences.
+    for day, slug, title in [
+        ("2027-01-07", "zxijz7df", "Dice Throne Learn to Play"),
+        ("2027-01-14", "51ri4b1c", "Dice Throne Weekly Play & Learn to Play"),
+        ("2027-01-21", "asbje70l", "Dice Throne Weekly Play & Learn to Play"),
+    ]:
+        all_candidates.append(dict(game="Dice Throne", url="https://challonge.com/"+slug,
+            label=title, text=f"{title} Raven Forge Games {day} 19:30"))
     for row in rows:
         row["registration_options"] = []
         if not row["registration_url"]:
