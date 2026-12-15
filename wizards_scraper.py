@@ -1,7 +1,7 @@
 """Collect public Wizards store event links and diagnose dynamic event listings."""
 import asyncio
 import re
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import urlparse, parse_qs, urlencode, urlunparse
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -50,13 +50,22 @@ async def scan_wizards(browser,url,classify):
         except Exception as exc: print("Wizards response inspection:",type(exc).__name__)
     page.on("response",lambda r:tasks.append(asyncio.create_task(inspect(r))))
     try:
-        await page.goto(url,wait_until="domcontentloaded",timeout=45000)
-        await page.wait_for_timeout(12000)
-        # Collect each visible batch; scroll nested event lists as well as the page.
+        # Preserve the store preview, then query the full public Magic event search.
+        base = urlparse(url)
+        query = {k:v[0] for k,v in parse_qs(base.query).items()}
+        query.pop("storeId", None)
+        query.update(searchType="magic-events", unit="mi", sortBy="date")
         seen = set()
-        idle = 0
-        for batch in range(18):
-            before = len(seen)
+        previous_page_ids = None
+        for batch in range(0, 25):
+            if batch == 0:
+                target = url
+            else:
+                query["page"] = str(batch)
+                target = urlunparse(base._replace(query=urlencode(query)))
+            await page.goto(target,wait_until="domcontentloaded",timeout=45000)
+            await page.wait_for_timeout(3500 if batch else 12000)
+            offset = len(found)
             for frame in page.frames:
                 try:
                     print("Wizards frame:",urlparse(frame.url).hostname,urlparse(frame.url).path)
@@ -68,7 +77,7 @@ async def scan_wizards(browser,url,classify):
                     for link in links:
                         if not is_detail(link["url"]): continue
                         print("Wizards detail candidate:",link["url"],repr(link["text"][:900]))
-                        if "raven forge" not in link["text"].lower() or len(link["text"])>500: continue
+                        if not re.search(r"(?im)^\s*Raven Forge Games\s*$",link["text"]) or len(link["text"])>500: continue
                         if len(re.findall(r"\b\d{1,2}:\d{2}\s*[AP]M\b",link["text"],re.I)) != 1: continue
                         g=classify(link["text"])
                         if g in ("Magic: The Gathering","Dungeons & Dragons"):
@@ -76,28 +85,24 @@ async def scan_wizards(browser,url,classify):
                     print("Wizards controls:",await frame.locator("button:visible,[role=button]:visible").all_inner_texts())
                 except RuntimeError: raise
                 except Exception as exc: print("Wizards frame inspection:",type(exc).__name__)
-            seen.update(r["url"] for r in found)
-            idle = idle + 1 if len(seen) == before else 0
-            print("Wizards batch:", batch, "unique candidates:", len(seen))
-            if idle >= 3:
-                break
-            for frame in page.frames:
-                try:
-                    await frame.evaluate("""() => {
-                        for (const e of document.querySelectorAll('*')) {
-                            if (e.scrollHeight > e.clientHeight + 30 && e.clientHeight > 80 &&
-                                /auto|scroll/.test(getComputedStyle(e).overflowY)) {
-                                e.scrollTop += Math.max(200, e.clientHeight * 0.85);
-                            }
-                        }
-                        window.scrollBy(0, Math.max(300, innerHeight * 0.85));
-                    }""")
-                    more = frame.get_by_role("button", name=re.compile(r"^(load more|show more events|next page)$", re.I))
-                    if await more.count() == 1 and await more.is_visible() and await more.is_enabled():
-                        await more.click(timeout=3000)
-                except Exception as exc:
-                    print("Wizards pagination:", type(exc).__name__)
-            await page.wait_for_timeout(1800)
+            page_ids = {parse_qs(urlparse(r["url"]).query).get("eventId",[r["url"]])[0] for r in found[offset:]}
+            seen.update(page_ids)
+            print("Wizards search page:",batch,"store candidates:",len(page_ids),"unique IDs:",len(seen))
+            if batch > 0:
+                body = await page.locator("body").inner_text(timeout=5000)
+                count = re.search(r"Showing\\s+(\\d+)\\s*[-–]\\s*(\\d+)\\s+of\\s+(\\d+)",body,re.I)
+                if count and int(count[2]) >= int(count[3]):
+                    break
+                if page_ids and page_ids == previous_page_ids:
+                    print("Wizards repeated page; stopping")
+                    break
+                previous_page_ids = page_ids
         if tasks: await asyncio.gather(*tasks,return_exceptions=True)
-        return list({(r["url"],r["text"]):r for r in found}.values())
+        # Same event may appear in the preview and search with different query strings.
+        unique = {}
+        for r in found:
+            p = urlparse(r["url"])
+            event_id = parse_qs(p.query).get("eventId",[p.path])[0]
+            unique.setdefault(event_id,r)
+        return list(unique.values())
     finally: await page.close()
