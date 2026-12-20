@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T12:07:32.157940-05:00",
+  "generated_at": "2026-12-20T16:23:34.332919-05:00",
   "timezone": "America/New_York",
   "store": {
     "name": "Raven Forge Games",
@@ -24,7 +24,7 @@
       ],
       "url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1",
       "status": "scanned",
-      "candidate_count": 116
+      "candidate_count": 117
     },
     {
       "games": [
@@ -135,7 +135,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.061964-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.184175-05:00",
       "button_url": "https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008517/",
       "button_label": "View Event Details"
     },
@@ -261,7 +261,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.132690-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.228015-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11373725",
       "button_label": "View Event Details"
     },
@@ -291,7 +291,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.045757-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.150711-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952326",
       "button_label": "View Event Details"
     },
@@ -369,7 +369,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.038333-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.114024-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1231900",
       "button_label": "View Event Details"
     },
@@ -399,7 +399,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.055797-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.176739-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952657",
       "button_label": "View Event Details"
     },
@@ -453,7 +453,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.059798-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.158849-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12485140",
       "button_label": "View Event Details"
     },
@@ -483,7 +483,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.051778-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.147752-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117243273684026317",
       "button_label": "View Event Details"
     },
@@ -657,7 +657,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.067512-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.265676-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120430",
       "button_label": "View Event Details"
     },
@@ -687,7 +687,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.017551-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.167562-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1238219",
       "button_label": "View Event Details"
     },
@@ -717,7 +717,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.086415-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.294578-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11876269",
       "button_label": "View Event Details"
     },
@@ -747,7 +747,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.155681-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.295485-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952332",
       "button_label": "View Event Details"
     },
@@ -921,7 +921,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.135045-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.231511-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11373726",
       "button_label": "View Event Details"
     },
@@ -951,7 +951,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.046336-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.151659-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952327",
       "button_label": "View Event Details"
     },
@@ -1029,7 +1029,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.039112-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.115325-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1242250",
       "button_label": "View Event Details"
     },
@@ -1059,7 +1059,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.056226-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.177426-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/7952658",
       "button_label": "View Event Details"
     },
@@ -1113,7 +1113,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.059949-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.159106-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12485141",
       "button_label": "View Event Details"
     },
@@ -1239,7 +1239,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.090127-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.301372-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11587450",
       "button_label": "View Event Details"
     },
@@ -1317,7 +1317,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.014474-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.187167-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120235",
       "button_label": "View Event Details"
     },
@@ -1443,7 +1443,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.069840-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.269218-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=2&unit=mi&sortBy=date&eventId=12120431",
       "button_label": "View Event Details"
     },
@@ -1473,7 +1473,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.018416-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.168785-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1248393",
       "button_label": "View Event Details"
     },
@@ -1695,7 +1695,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.156348-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.295875-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117804237668260128",
       "button_label": "View Event Details"
     },
@@ -1725,7 +1725,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.137409-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.235040-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=12120366",
       "button_label": "View Event Details"
     },
@@ -1755,7 +1755,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.046945-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.152624-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9113516",
       "button_label": "View Event Details"
     },
@@ -1833,7 +1833,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.039922-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.116574-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1253503",
       "button_label": "View Event Details"
     },
@@ -1863,7 +1863,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.056681-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.178130-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9114057",
       "button_label": "View Event Details"
     },
@@ -2037,7 +2037,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.092641-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.305308-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=11587451",
       "button_label": "View Event Details"
     },
@@ -2211,7 +2211,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.072192-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.272794-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=12120432",
       "button_label": "View Event Details"
     },
@@ -2241,7 +2241,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.154787-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.328229-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12485058",
       "button_label": "View Event Details"
     },
@@ -2271,7 +2271,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.019251-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.169997-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087262",
       "button_label": "View Event Details"
     },
@@ -2493,7 +2493,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.156586-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.296237-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117804240736147786",
       "button_label": "View Event Details"
     },
@@ -2523,7 +2523,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.139740-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.238563-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120367",
       "button_label": "View Event Details"
     },
@@ -2553,7 +2553,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.047549-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.153590-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9113517",
       "button_label": "View Event Details"
     },
@@ -2631,7 +2631,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.040721-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.117872-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1263619",
       "button_label": "View Event Details"
     },
@@ -2829,7 +2829,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.095158-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.309181-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=11587452",
       "button_label": "View Event Details"
     },
@@ -3027,7 +3027,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.074558-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.276464-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120433",
       "button_label": "View Event Details"
     },
@@ -3057,7 +3057,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.020075-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.170972-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1271325",
       "button_label": "View Event Details"
     },
@@ -3087,7 +3087,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.055360-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.332738-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=11753750",
       "button_label": "View Event Details"
     },
@@ -3117,7 +3117,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.051353-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.149304-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9114070",
       "button_label": "View Event Details"
     },
@@ -3195,7 +3195,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.052443-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.328866-05:00",
       "button_url": "https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003856/",
       "button_label": "View Event Details"
     },
@@ -3345,7 +3345,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.156818-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.296596-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117804242614426983",
       "button_label": "View Event Details"
     },
@@ -3375,7 +3375,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.142072-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.242136-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120368",
       "button_label": "View Event Details"
     },
@@ -3405,7 +3405,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.048138-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.154570-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9113518",
       "button_label": "View Event Details"
     },
@@ -3483,7 +3483,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.041520-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.119079-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1279219",
       "button_label": "View Event Details"
     },
@@ -3705,7 +3705,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.097647-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.313050-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=12120393",
       "button_label": "View Event Details"
     },
@@ -3879,7 +3879,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.076906-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.280063-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=12120434",
       "button_label": "View Event Details"
     },
@@ -3909,7 +3909,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.020894-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.172173-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1288403",
       "button_label": "View Event Details"
     },
@@ -3939,7 +3939,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.045057-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.328679-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117571720906256150",
       "button_label": "View Event Details"
     },
@@ -3969,7 +3969,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.087555-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.189094-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/8863867",
       "button_label": "View Event Details"
     },
@@ -4143,7 +4143,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.157643-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.176030-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117634088988527499",
       "button_label": "View Event Details"
     },
@@ -4173,7 +4173,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.144440-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.245722-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=6&unit=mi&sortBy=date&eventId=12120369",
       "button_label": "View Event Details"
     },
@@ -4203,7 +4203,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.048742-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.155553-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9113519",
       "button_label": "View Event Details"
     },
@@ -4281,7 +4281,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.042313-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.120293-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1295425",
       "button_label": "View Event Details"
     },
@@ -4311,7 +4311,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.058011-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.180245-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9114060",
       "button_label": "View Event Details"
     },
@@ -4461,7 +4461,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.100028-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.316728-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=7&unit=mi&sortBy=date&eventId=12120394",
       "button_label": "View Event Details"
     },
@@ -4659,7 +4659,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.079258-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.283678-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=7&unit=mi&sortBy=date&eventId=12120435",
       "button_label": "View Event Details"
     },
@@ -4689,7 +4689,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.021709-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.173378-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1304120",
       "button_label": "View Event Details"
     },
@@ -4839,7 +4839,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.108477-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.294775-05:00",
       "button_url": "https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003857/",
       "button_label": "View Event Details"
     },
@@ -5013,7 +5013,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.146785-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.249304-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120370",
       "button_label": "View Event Details"
     },
@@ -5043,7 +5043,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.049357-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.156523-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9113520",
       "button_label": "View Event Details"
     },
@@ -5121,7 +5121,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.043116-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.121498-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1310466",
       "button_label": "View Event Details"
     },
@@ -5151,7 +5151,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.058461-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.180951-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9114061",
       "button_label": "View Event Details"
     },
@@ -5325,7 +5325,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.102563-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.320546-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120395",
       "button_label": "View Event Details"
     },
@@ -5499,7 +5499,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.081653-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.287312-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12120436",
       "button_label": "View Event Details"
     },
@@ -5529,7 +5529,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.108184-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.166318-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=8&unit=mi&sortBy=date&eventId=12485059",
       "button_label": "View Event Details"
     },
@@ -5559,7 +5559,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.022544-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.174367-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087275",
       "button_label": "View Event Details"
     },
@@ -5589,7 +5589,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.065048-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.184918-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9113530",
       "button_label": "View Event Details"
     },
@@ -5811,7 +5811,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.149122-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.252870-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=9&unit=mi&sortBy=date&eventId=12120371",
       "button_label": "View Event Details"
     },
@@ -5841,7 +5841,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.050244-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.157495-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9113521",
       "button_label": "View Event Details"
     },
@@ -5919,7 +5919,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.043926-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.122757-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087285",
       "button_label": "View Event Details"
     },
@@ -5949,7 +5949,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.058912-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.181633-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9114062",
       "button_label": "View Event Details"
     },
@@ -6099,7 +6099,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.105069-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.324406-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=9&unit=mi&sortBy=date&eventId=12120396",
       "button_label": "View Event Details"
     },
@@ -6273,7 +6273,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.084036-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.290935-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=9&unit=mi&sortBy=date&eventId=12120437",
       "button_label": "View Event Details"
     },
@@ -6303,7 +6303,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.023372-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.175608-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1331790",
       "button_label": "View Event Details"
     },
@@ -6333,7 +6333,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.064379-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.260099-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=10&unit=mi&sortBy=date&eventId=12408713",
       "button_label": "View Event Details"
     },
@@ -6603,7 +6603,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.151503-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.256446-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=10&unit=mi&sortBy=date&eventId=12120372",
       "button_label": "View Event Details"
     },
@@ -6633,7 +6633,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.050889-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.158461-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9113522",
       "button_label": "View Event Details"
     },
@@ -6735,7 +6735,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2026-12-20T12:07:32.059366-05:00",
+      "registration_verified_at": "2026-12-20T16:23:34.182364-05:00",
       "button_url": "https://www.bandai-tcg-plus.com/event/9114063",
       "button_label": "View Event Details"
     },
