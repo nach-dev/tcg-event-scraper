@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T00:42:10.123747-05:00",
+  "generated_at": "2027-01-02T08:24:20.762569-05:00",
   "timezone": "America/New_York",
   "store": {
     "name": "Raven Forge Games",
@@ -41,7 +41,7 @@
       ],
       "url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "status": "scanned",
-      "candidate_count": 37
+      "candidate_count": 0
     },
     {
       "games": [
@@ -49,7 +49,7 @@
       ],
       "url": "https://tcg.ravensburgerplay.com/stores/d9a4caf9-daf1-43d2-8c26-83879cccd8a9",
       "status": "scanned",
-      "candidate_count": 20
+      "candidate_count": 21
     },
     {
       "games": [
@@ -159,7 +159,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.021682-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.747253-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120431",
       "button_label": "View Event Details"
     },
@@ -189,7 +189,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.068438-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.733558-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1248393",
       "button_label": "View Event Details"
     },
@@ -387,7 +387,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.112713-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.760892-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11587466",
       "button_label": "View Event Details"
     },
@@ -417,7 +417,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.055503-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.722731-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117804237668260128",
       "button_label": "View Event Details"
     },
@@ -447,7 +447,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.083269-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.725362-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120366",
       "button_label": "View Event Details"
     },
@@ -468,7 +468,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9113516",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -478,6 +478,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.001879-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9113516",
       "button_label": "View Event Details"
     },
@@ -555,7 +556,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.010491-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.738711-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1253503",
       "button_label": "View Event Details"
     },
@@ -576,7 +577,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9114057",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -586,6 +587,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.058106-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9114057",
       "button_label": "View Event Details"
     },
@@ -639,7 +641,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.051485-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.720265-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12485142",
       "button_label": "View Event Details"
     },
@@ -765,7 +767,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.098642-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.754493-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11587451",
       "button_label": "View Event Details"
     },
@@ -843,7 +845,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.065250-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.702716-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120236",
       "button_label": "View Event Details"
     },
@@ -873,7 +875,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:09.989954-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.707302-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12614657",
       "button_label": "View Event Details"
     },
@@ -951,7 +953,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.023406-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.748037-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120432",
       "button_label": "View Event Details"
     },
@@ -981,7 +983,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.064878-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.746470-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12485058",
       "button_label": "View Event Details"
     },
@@ -1011,7 +1013,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.069398-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.734220-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087262",
       "button_label": "View Event Details"
     },
@@ -1056,7 +1058,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9415037",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -1066,6 +1068,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.116916-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9415037",
       "button_label": "View Event Details"
     },
@@ -1239,7 +1242,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.055834-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.723027-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117804240736147786",
       "button_label": "View Event Details"
     },
@@ -1269,7 +1272,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.084711-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.726157-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120367",
       "button_label": "View Event Details"
     },
@@ -1290,7 +1293,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9113517",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -1300,6 +1303,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.002812-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9113517",
       "button_label": "View Event Details"
     },
@@ -1377,7 +1381,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.011676-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.739237-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1263619",
       "button_label": "View Event Details"
     },
@@ -1398,7 +1402,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": null,
-      "match_status": "ambiguous",
+      "match_status": "unmatched",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [],
       "registration_verified_at": null,
@@ -1479,7 +1483,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.052075-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.720560-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12485143",
       "button_label": "View Event Details"
     },
@@ -1581,7 +1585,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.100350-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.755403-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11587452",
       "button_label": "View Event Details"
     },
@@ -1659,7 +1663,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.065568-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.703111-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120237",
       "button_label": "View Event Details"
     },
@@ -1689,7 +1693,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:09.992013-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.708121-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12614955",
       "button_label": "View Event Details"
     },
@@ -1791,7 +1795,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.025193-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.748848-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120433",
       "button_label": "View Event Details"
     },
@@ -1845,7 +1849,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.123363-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.732763-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11753750",
       "button_label": "View Event Details"
     },
@@ -1866,7 +1870,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9114070",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -1876,6 +1880,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.111285-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9114070",
       "button_label": "View Event Details"
     },
@@ -1953,7 +1958,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.117092-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.705248-05:00",
       "button_url": "https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003856/",
       "button_label": "View Event Details"
     },
@@ -2079,7 +2084,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.113055-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.761060-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=11587467",
       "button_label": "View Event Details"
     },
@@ -2109,7 +2114,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.056180-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.723312-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117804242614426983",
       "button_label": "View Event Details"
     },
@@ -2139,7 +2144,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.086176-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.726941-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120368",
       "button_label": "View Event Details"
     },
@@ -2160,7 +2165,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9113518",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -2170,6 +2175,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.003747-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9113518",
       "button_label": "View Event Details"
     },
@@ -2247,7 +2253,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.012851-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.739756-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1279219",
       "button_label": "View Event Details"
     },
@@ -2268,7 +2274,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": null,
-      "match_status": "ambiguous",
+      "match_status": "unmatched",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [],
       "registration_verified_at": null,
@@ -2349,7 +2355,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.052620-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.720842-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12485144",
       "button_label": "View Event Details"
     },
@@ -2475,7 +2481,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.102046-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.756299-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=stores&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&storeId=14156&page=1&eventId=12120393",
       "button_label": "View Event Details"
     },
@@ -2577,7 +2583,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:09.993814-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.708918-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=2&unit=mi&sortBy=date&eventId=12616096",
       "button_label": "View Event Details"
     },
@@ -2655,7 +2661,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.026873-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.749631-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=2&unit=mi&sortBy=date&eventId=12120434",
       "button_label": "View Event Details"
     },
@@ -2685,7 +2691,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.070354-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.734871-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1288403",
       "button_label": "View Event Details"
     },
@@ -2715,7 +2721,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.111706-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.738183-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117571720906256150",
       "button_label": "View Event Details"
     },
@@ -2736,7 +2742,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/8863867",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -2746,6 +2752,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.112367-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/8863867",
       "button_label": "View Event Details"
     },
@@ -2919,7 +2926,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.050824-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.760717-05:00",
       "button_url": "https://playriftbound.com/en-US/events/117634088988527499",
       "button_label": "View Event Details"
     },
@@ -2949,7 +2956,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.087619-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.727857-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=12120369",
       "button_label": "View Event Details"
     },
@@ -2970,7 +2977,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9113519",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -2980,6 +2987,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.004677-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9113519",
       "button_label": "View Event Details"
     },
@@ -3057,7 +3065,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.014053-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.740278-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1295425",
       "button_label": "View Event Details"
     },
@@ -3078,7 +3086,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9114060",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -3088,6 +3096,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.060111-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9114060",
       "button_label": "View Event Details"
     },
@@ -3237,7 +3246,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.103717-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.757078-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=12120394",
       "button_label": "View Event Details"
     },
@@ -3435,7 +3444,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.028557-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.750411-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=3&unit=mi&sortBy=date&eventId=12120435",
       "button_label": "View Event Details"
     },
@@ -3465,7 +3474,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.071321-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.735518-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1304120",
       "button_label": "View Event Details"
     },
@@ -3615,7 +3624,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.096686-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.744757-05:00",
       "button_url": "https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003857/",
       "button_label": "View Event Details"
     },
@@ -3789,7 +3798,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.089074-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.728647-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120370",
       "button_label": "View Event Details"
     },
@@ -3810,7 +3819,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9113520",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -3820,6 +3829,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.005595-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9113520",
       "button_label": "View Event Details"
     },
@@ -3897,7 +3907,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.015224-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.740791-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1310466",
       "button_label": "View Event Details"
     },
@@ -3918,7 +3928,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9114061",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -3928,6 +3938,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.060764-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9114061",
       "button_label": "View Event Details"
     },
@@ -4101,7 +4112,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.105474-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.757980-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120395",
       "button_label": "View Event Details"
     },
@@ -4275,7 +4286,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.030275-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.751198-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120436",
       "button_label": "View Event Details"
     },
@@ -4305,7 +4316,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.096365-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.744129-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12485059",
       "button_label": "View Event Details"
     },
@@ -4335,7 +4346,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.072281-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.736172-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087275",
       "button_label": "View Event Details"
     },
@@ -4356,7 +4367,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9113530",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -4366,6 +4377,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.077150-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9113530",
       "button_label": "View Event Details"
     },
@@ -4587,7 +4599,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.090521-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.729435-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120371",
       "button_label": "View Event Details"
     },
@@ -4608,7 +4620,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9113521",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -4618,6 +4630,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.006537-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9113521",
       "button_label": "View Event Details"
     },
@@ -4695,7 +4708,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.016427-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.741322-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1087285",
       "button_label": "View Event Details"
     },
@@ -4716,7 +4729,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9114062",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -4726,6 +4739,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.061431-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9114062",
       "button_label": "View Event Details"
     },
@@ -4875,7 +4889,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.107201-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.758870-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120396",
       "button_label": "View Event Details"
     },
@@ -5049,7 +5063,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.031985-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.751981-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120437",
       "button_label": "View Event Details"
     },
@@ -5079,7 +5093,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.073214-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.736809-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1331790",
       "button_label": "View Event Details"
     },
@@ -5109,7 +5123,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.119557-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.745575-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12408713",
       "button_label": "View Event Details"
     },
@@ -5379,7 +5393,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.091986-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.730229-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120372",
       "button_label": "View Event Details"
     },
@@ -5400,7 +5414,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9113522",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -5410,6 +5424,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.007444-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9113522",
       "button_label": "View Event Details"
     },
@@ -5487,7 +5502,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.017603-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.741834-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1335425",
       "button_label": "View Event Details"
     },
@@ -5508,7 +5523,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9114063",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -5518,6 +5533,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.062104-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9114063",
       "button_label": "View Event Details"
     },
@@ -5691,7 +5707,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.108889-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.759771-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=4&unit=mi&sortBy=date&eventId=12120397",
       "button_label": "View Event Details"
     },
@@ -5889,7 +5905,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.034030-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.752748-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120438",
       "button_label": "View Event Details"
     },
@@ -5919,7 +5935,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.074129-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.737335-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1342185",
       "button_label": "View Event Details"
     },
@@ -5949,7 +5965,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.116239-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.706284-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12327688",
       "button_label": "View Event Details"
     },
@@ -5970,7 +5986,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9113531",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -5980,6 +5996,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.078958-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9113531",
       "button_label": "View Event Details"
     },
@@ -6081,7 +6098,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.096879-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.744574-05:00",
       "button_url": "https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-003211/",
       "button_label": "View Event Details"
     },
@@ -6231,7 +6248,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.093434-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.731011-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120373",
       "button_label": "View Event Details"
     },
@@ -6252,7 +6269,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9113523",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -6262,6 +6279,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.008347-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9113523",
       "button_label": "View Event Details"
     },
@@ -6339,7 +6357,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.018811-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.742354-05:00",
       "button_url": "https://tcg.ravensburgerplay.com/events/1346802",
       "button_label": "View Event Details"
     },
@@ -6360,7 +6378,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9114064",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -6370,6 +6388,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.062756-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9114064",
       "button_label": "View Event Details"
     },
@@ -6519,7 +6538,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.110597-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.760548-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120398",
       "button_label": "View Event Details"
     },
@@ -6741,7 +6760,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.080575-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.762374-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12485060",
       "button_label": "View Event Details"
     },
@@ -6761,13 +6780,19 @@
       "source_url": "https://www.ravenforgegames.com/",
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
-      "registration_url": null,
-      "match_status": "unmatched",
+      "registration_url": "https://tcg.ravensburgerplay.com/events/1353889",
+      "match_status": "matched_event",
       "fallback_url": "https://tcg.ravensburgerplay.com/stores/d9a4caf9-daf1-43d2-8c26-83879cccd8a9",
-      "registration_options": [],
-      "registration_verified_at": null,
-      "button_url": "https://tcg.ravensburgerplay.com/stores/d9a4caf9-daf1-43d2-8c26-83879cccd8a9",
-      "button_label": "Find Event"
+      "registration_options": [
+        {
+          "url": "https://tcg.ravensburgerplay.com/events/1353889",
+          "label": "FEB 27 • 1:00 PM (EST)\nUpcoming\nLorcana League\nRaven Forge Games\n132 South Steele Street SANFORD, NC 27330 UNITED STATES\nCore Constructed\nWeekly Play (Constructed)\n0 / 32 spots\n$5.00",
+          "application_open": null
+        }
+      ],
+      "registration_verified_at": "2027-01-02T08:24:20.737980-05:00",
+      "button_url": "https://tcg.ravensburgerplay.com/events/1353889",
+      "button_label": "View Event Details"
     },
     {
       "calendar_event_id": "4u49i3e58bf73lmq7jditr6fhs@google.com:2027-02-27T19:00:00-05:00",
@@ -7083,7 +7108,7 @@
           "application_open": null
         }
       ],
-      "registration_verified_at": "2027-01-02T00:42:10.094892-05:00",
+      "registration_verified_at": "2027-01-02T08:24:20.731805-05:00",
       "button_url": "https://locator.wizards.com/search?searchType=magic-events&query=132+S+Steele+St%2C+Sanford%2C+NC%2C+27330%2C+US&distance=10&page=5&unit=mi&sortBy=date&eventId=12120374",
       "button_label": "View Event Details"
     },
@@ -7104,7 +7129,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9113524",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -7114,6 +7139,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.009244-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9113524",
       "button_label": "View Event Details"
     },
@@ -7206,7 +7232,7 @@
       "location_text": "132 S. Steele St., Sanford, NC 27330",
       "verified_store": true,
       "registration_url": "https://www.bandai-tcg-plus.com/event/9114065",
-      "match_status": "matched_event",
+      "match_status": "cached_event",
       "fallback_url": "https://www.bandai-tcg-plus.com/event?organizer_id=1744&organizer_name=Raven%20Forge%20Games",
       "registration_options": [
         {
@@ -7216,6 +7242,7 @@
         }
       ],
       "registration_verified_at": "2027-01-02T00:42:10.063413-05:00",
+      "registration_stale": true,
       "button_url": "https://www.bandai-tcg-plus.com/event/9114065",
       "button_label": "View Event Details"
     }
